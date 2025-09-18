@@ -1,4 +1,4 @@
-Attendance:
+### Attendance:
 * Karim
 * Asim
 * Johnny
@@ -9,10 +9,11 @@ Attendance:
 * Zach
 * Mahmoud
 
-Absent:
+### Absent:
 * Danny
+* Renal
 
-Notes:
+### Notes:
 * Created milestones for first 3 iterations on GitHub
 * Deleted some default labels from GitHub
 * Created the Wiki
@@ -20,12 +21,12 @@ Notes:
 * Created a domain model
 * Discussed MVP of project
 
-What is MVP?
+### What is MVP?
 * Team/League Creation
 * Tournament Creation
 * Scheduling
 * Messaging
 
-Action items:
+### Action items:
 * Breakdown of epics into features
 * Create documentation justifying stack
