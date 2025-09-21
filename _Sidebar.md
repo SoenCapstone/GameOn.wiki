@@ -8,3 +8,33 @@
         </ul>
     </li>
 </ul>
+
+## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Risks">Risks</a>
+
+## User consent and end-user license agreement
+
+## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Legal-and-Ethical-Issues">Legal and Ethical Issues</a>
+
+## Economic
+
+## Budget
+
+## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Personas">Personas</a>
+
+## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Diversity-Statement">Diversity Statement</a>
+
+## Overall Architecture and Class Diagram
+
+## Infrastructure and Tools
+
+## Name Conventions
+
+## Testing Plan and Continuous Integration
+
+## Security
+
+## Performance
+
+## Deployment Plan and Infrastructure
+
+## Missing Knowledge and Independent Learning
