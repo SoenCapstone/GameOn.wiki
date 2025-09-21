@@ -15,7 +15,7 @@
 
 ## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Legal-and-Ethical-Issues">Legal and Ethical Issues</a>
 
-## Economic
+## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Economic">Economic</a>
 
 ## Budget
 
