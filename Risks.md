@@ -1,5 +1,3 @@
-# Risks
-
 - **Scheduling Complexity Risk**  
   The scheduling of leagues is known to be complex, particularly in the case of this app where many sports, venues, and time are involved. If the scheduling algorithm cannot solve problems such as double booking or quick adaptation to changes, then users will stop using the app.
 
