@@ -1,4 +1,4 @@
-### ☕ Java / Spring Boot (Backend)
+### Java / Spring Boot (Backend)
 
 * [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 * [Spring Boot Naming Conventions](https://docs.spring.io/spring-boot/reference/using/structuring-your-code.html)
