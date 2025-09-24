@@ -28,7 +28,7 @@
 
 ## Infrastructure and Tools
 
-## Name Conventions
+## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Name-Conventions">Name Conventions</a>
 
 ## Testing Plan and Continuous Integration
 
