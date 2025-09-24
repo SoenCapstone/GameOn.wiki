@@ -12,7 +12,7 @@
 
 ## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Risks">Risks</a>
 
-## User consent and end-user license agreement
+## <a href= "https://github.com/SoenCapstone/GameOn/wiki/User-consent-and-end%E2%80%90user-license-agreement">User consent and end-user license agreement</a>
 
 ## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Legal-and-Ethical-Issues">Legal and Ethical Issues</a>
 
