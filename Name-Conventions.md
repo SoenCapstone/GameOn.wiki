@@ -1,18 +1,11 @@
-### Java / Spring Boot (Backend)
+### Java / Spring Boot
 
 * [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 * [Spring Boot Naming Conventions](https://docs.spring.io/spring-boot/reference/using/structuring-your-code.html)
 
 ---
 
-### React / JavaScript (Frontend)
-
-* [Airbnb React Style Guide](https://github.com/airbnb/javascript/tree/master/react#readme)
-* [React Official – Naming Conventions](https://react.dev/learn#naming-conventions)
-
----
-
-### Expo / React Native (Mobile)
+### React Native
 
 * [React Native Official – Code Style](https://reactnative.dev/docs/style)
 
