@@ -4,6 +4,7 @@
 <ul>
     <li>Iteration 1
         <ul>
+            <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-September-14,-2025-%E2%80%90-Kickoff-Meeting">2025-09-14</a></li>
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-September-18,-2025-%E2%80%90-First-Design-Meeting">2025-09-18</a></li>
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-September-21,-2025-%E2%80%90-Features-Meeting">2025-09-21</a></li>
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-September-22,-2025-%E2%80%90-Design-meeting">2025-09-22</a></li>
