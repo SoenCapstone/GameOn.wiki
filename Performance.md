@@ -8,4 +8,4 @@ Using **React Native** with **Spring Boot** and **MongoDB** creates a strong fou
 
 Together, React Native, Spring Boot, and MongoDB deliver: a responsive frontend, an efficient backend, and a scalable database. APIs can be optimized to return only the required data, reducing payload sizes and improving load times.
 
-To prove performance, it’s essential to establish baselines early. Typical metrics include app startup time, API latency, and database query performance (indexed vs. non-indexed). This will prove the performance that our app claims to be able to accomplish, and will also set a standard that we would like to keep throughout development, and if we plan to improve this performance later down the road as well.
+To prove performance, it’s essential to establish baselines early. The metrics that will be used include app startup time, API latency, and database query performance (indexed vs. non-indexed). This will demonstrate the performance that our app claims to achieve, and will also establish a standard that we aim to maintain throughout development, as well as any potential improvements we may make in the future.
