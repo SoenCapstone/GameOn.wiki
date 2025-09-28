@@ -1,6 +1,8 @@
-Using **React Native** with **MongoDB** creates a strong foundation for building mobile apps that are both performant and scalable. React Native renders with native components, which means smooth animations and near-native speed, all from a single codebase across iOS and Android.
+Using **React Native** with **Spring Boot** and **MongoDB** creates a strong foundation for building mobile apps that are both performant and scalable. 
 
-**Spring Boot** serves as the backend layer, providing production-ready APIs with minimal configuration. It handles routing, request processing, and caching which integrates seamlessly with MongoDB through Spring Data. Spring Boot guarantees dependable and quick communication between the database and the mobile application with capabilities like connection pooling and asynchronous request handling.
+**React Native** renders with native components, which means smooth animations and near-native speed, all from a single codebase across iOS and Android.
+
+**Spring Boot** serves as the backend layer, providing production-ready APIs with minimal configuration. It handles routing, request processing, and caching, which integrates seamlessly with MongoDB through Spring Data. Spring Boot guarantees dependable and quick communication between the database and the mobile application with capabilities like connection pooling and asynchronous request handling.
 
 **MongoDB** powers the data layer with a flexible document model that works naturally with JSON-like data. Fast queries are made possible via indexing, and expansion is supported by horizontal scaling. MongoDB is perfect for mobile apps since it provides offline-first syncing via Realm and real-time updates with Change Streams.
 
