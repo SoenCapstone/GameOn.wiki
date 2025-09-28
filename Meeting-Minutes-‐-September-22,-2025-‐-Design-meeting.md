@@ -1,6 +1,7 @@
 ### Date: September 22, 2025
 ### Time: 9:00 PM
 **Attendance**: Asim, Johnny, Karim, Luca, Mahmoud, Maria, Zach, Renal, Danny, Lara
+
 Note Taker: Maria Balanjian
 
 ## Notes:
