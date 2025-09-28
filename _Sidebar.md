@@ -34,7 +34,7 @@
 
 ## Security
 
-## Performance
+## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Performance">Performance</a>
 
 ## Deployment Plan and Infrastructure
 
