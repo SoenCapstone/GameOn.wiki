@@ -26,7 +26,7 @@
 
 ## Overall Architecture and Class Diagram
 
-## Infrastructure and Tools
+## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Infrastructure-and-Tools">Infrastructure and Tools</a>
 
 ## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Name-Conventions">Name Conventions</a>
 
