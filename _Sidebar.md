@@ -6,6 +6,7 @@
         <ul>
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-September-18,-2025-%E2%80%90-First-Design-Meeting">2025-09-18</a></li>
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-September-21,-2025-%E2%80%90-Features-Meeting">2025-09-21</a></li>
+            <li><a href="https://github.com/SoenCapstone/GameOn/wiki/2025%E2%80%9009%E2%80%9022">2025-09-22</a></li>
         </ul>
     </li>
 </ul>
