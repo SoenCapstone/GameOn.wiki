@@ -11,6 +11,11 @@
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-September-28,-2025-%E2%80%90-Retrospective-Meeting">2025-09-28</a></li>
         </ul>
     </li>
+    <li>Iteration 2
+        <ul>
+            <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-October-9,-2025-%E2%80%90-Progress-Review-Meeting">2025-10-09</a></li>
+        </ul>
+    </li>
 </ul>
 
 ## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Risks">Risks</a>
