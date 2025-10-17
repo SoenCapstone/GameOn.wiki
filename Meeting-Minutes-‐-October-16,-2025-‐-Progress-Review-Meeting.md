@@ -1,15 +1,15 @@
-**Meeting Minutes**
+### Date: 16/10/2025
+### Time: 09:00 PM
+**Attendance**: Mahmoud, Asim, Johnny, Karim, Lara, Luca, Maria, Renal, Zach
 
-Date: 16/10/2025
-Time: 09:00 PM
-Attendance: Mahmoud, Asim, Johnny, Karim, Lara, Luca, Maria, Renal, Zach
 Absent: Danny, Sam
+
 Note Taker: Renal
 
-Notes:
+## Notes:
 * Reviewed requirements for first release.
 * Plan and assign more tasks for the iteration mainly for fleshing out our documentation.
 
-Action Items:
+## Action Items:
 * Complete required documentation.
 * Next meeting: Sunday, 10:00 AM
