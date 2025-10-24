@@ -33,7 +33,7 @@
 
 ## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Diversity-Statement">Diversity Statement</a>
 
-## Overall Architecture and Class Diagram
+## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Overall-Architecture-and-Class-Diagram">Overall Architecture and Class Diagram</a>
 
 ## <a href= "https://github.com/SoenCapstone/GameOn/wiki/Infrastructure-and-Tools">Infrastructure and Tools</a>
 
