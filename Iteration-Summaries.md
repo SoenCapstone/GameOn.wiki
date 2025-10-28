@@ -1,7 +1,7 @@
-## i. Iteration 1
+## a. Iteration 1
 
-## ii. Iteration 2
+## b. Iteration 2
 
-## iii. Iteration 3
+## c. Iteration 3
 
-## iv. Iteration 4
+## d. Iteration 4
