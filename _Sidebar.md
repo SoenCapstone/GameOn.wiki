@@ -14,13 +14,13 @@
 
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Background"> Background </a></p></li>
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy"> Rollout Strategy </a></p></li>
-<p><ol>
-
+<ol>
+<p>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy#a-security"> Security </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy#b-performance"> Performance </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy#c-deployment-plan"> Deployment Plan </a></il>
-
-</ol></p>
+</p>
+</ol>
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation"> User Investigation </a></p></li>
 <ol>
 
