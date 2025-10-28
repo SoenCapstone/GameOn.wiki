@@ -1,7 +1,7 @@
-## i. Architecture Layer
+## a. Architecture Layer
 
-## ii. UML Class Diagram
+## b. UML Class Diagram
 
-## iii. Domain Diagrams
+## c. Domain Diagrams
 
-## iv. Interaction/Sequence Diagrams (Potentially)
+## d. Interaction/Sequence Diagrams (Potentially)
