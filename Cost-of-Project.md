@@ -1,3 +1,3 @@
-## i. Planning
+## a. Planning
 
-## ii. Development
+## b. Development
