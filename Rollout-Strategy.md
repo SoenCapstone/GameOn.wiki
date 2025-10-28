@@ -1,5 +1,5 @@
-## Security
+## i. Security
 
-## Performance
+## ii. Performance
 
-## Deployment Plan
+## iii. Deployment Plan
