@@ -1,3 +1,3 @@
-## i. Personas
+## a. Personas
 
-## ii. Mockups
+## b. Mockups
