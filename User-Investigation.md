@@ -1,7 +1,7 @@
-## i. Designing Experiments
+## a. Designing Experiments
 
-## ii. Conduct Experiments
+## b. Conduct Experiments
 
-## iii. Result Analysis
+## c. Result Analysis
 
-## iv. Interpretation
+## d. Interpretation
