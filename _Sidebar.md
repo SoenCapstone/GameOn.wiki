@@ -100,7 +100,7 @@
 
 <li><p> Meeting Minutes </p></li>
 <ul>
-    <li>Iteration 1
+    <li><p> Iteration 1 </p>
         <ul>
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-September-14,-2025-%E2%80%90-Kickoff-Meeting">2025-09-14</a></li>
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-September-18,-2025-%E2%80%90-First-Design-Meeting">2025-09-18</a></li>
@@ -109,7 +109,7 @@
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-September-28,-2025-%E2%80%90-Retrospective-Meeting">2025-09-28</a></li>
         </ul>
     </li>
-    <li>Iteration 2
+    <li><p> Iteration 2 </p>
         <ul>
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-October-9,-2025-%E2%80%90-Progress-Review-Meeting">2025-10-09</a></li>
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-October-16,-2025-%E2%80%90-Progress-Review-Meeting">2025-10-16</a></li>
