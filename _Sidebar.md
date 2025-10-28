@@ -14,22 +14,22 @@
 
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Background"> Background </a></p></li>
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy"> Rollout Strategy </a></p></li>
-<ol>
-<p>
+<ol><p>
+
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy#a-security"> Security </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy#b-performance"> Performance </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy#c-deployment-plan"> Deployment Plan </a></il>
-</p>
-</ol>
+
+</p></ol>
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation"> User Investigation </a></p></li>
-<ol>
+<ol><p>
 
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation#a-designing-experiments"> Designing Experiments </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation#b-conduct-experiments"> Conduct Experiments </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation#c-result-analysis"> Result Analysis </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation#d-interpretation"> Interpretation </a></li>
 
-</ol>
+</p></ol>
 
 </ol>
 
@@ -37,21 +37,21 @@
 <ol>
 
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture"> Architecture </a></p></li>
-<ol>
+<ol><p>
 
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#a-architecture-layer"> Architecture Layer </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#b-uml-class-diagram"> UML Class Diagram </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#c-domain-diagrams"> Domain Diagrams </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#d-interactionsequence-diagrams-potentially"> Interaction/Sequence Diagrams </a></li>
 
-</ol>
+</p></ol>
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/UI-Mockups"> UI Mockups </a></p></li>
-<ol>
+<ol><p>
 
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/UI-Mockups#a-personas"> Personas </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/UI-Mockups#b-mockups"> Mockups </a></li>
 
-</ol>
+</p></ol>
 
 </ol>
 
@@ -80,12 +80,12 @@
 
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Monetization"> Monetization </a></p></li>
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Cost-of-Project"> Cost of Project </a></p></li>
-<ol>
+<ol><p>
 
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Cost-of-Project#a-planning"> Planning </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Cost-of-Project#b-development"> Development </a></li>
 
-</ol>
+</p></ol>
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Monetary-Projections"> Monetary Projections </a></p></li>
 
 </ol>
