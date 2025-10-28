@@ -1,69 +1,104 @@
 <ol>
 
-<li> Problem Analysis </li>
+<li><p> Problem Analysis </p></li>
 
 <ol>
 
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Problem-Statement"> Problem Statement </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Problem-Risks"> Problem Risks </a></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Problem-Statement"> Problem Statement </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Problem-Risks"> Problem Risks </a></p></li>
 
 </ol>
 
-<li> Investigation </li>
+<li><p> Investigation </p></li>
 <ol>
 
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Background"> Background </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy"> Rollout Strategy </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation"> User Investigation </a></li>
-
-</ol>
-
-<li> Technical Design </li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Background"> Background </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy"> Rollout Strategy </a></p></li>
 <ol>
 
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture"> Architecture </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/UI-Mockups"> UI Mockups </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy#a-security"> Security </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy#b-performance"> Performance </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Rollout-Strategy#c-deployment-plan"> Deployment Plan </a></il>
 
 </ol>
-
-<li> Release Doc (Design) </li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation"> User Investigation </a></p></li>
 <ol>
 
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Iteration-Summaries"> Iteration Summaries </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Feature-Summary"> Epics/Feature Summary </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation#a-designing-experiments"> Designing Experiments </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation#b-conduct-experiments"> Conduct Experiments </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation#c-result-analysis"> Result Analysis </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation#d-interpretation"> Interpretation </a></li>
 
 </ol>
 
-<li> Frameworks </li>
+</ol>
+
+<li><p> Technical Design </p></li>
 <ol>
 
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Stack-Explanation"> Stack Explanation </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Softwares-for-IDE's"> Softwares for IDE's </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Frameworks-and-Libraries"> Frameworks and Libraries </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Docker-Info"> Docker Info </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Naming-Conventions"> Naming Conventions </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Testing-Pipeline"> Testing Pipeline </a></li>
-
-</ol>
-
-<li> Business Model </li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture"> Architecture </a></p></li>
 <ol>
 
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Monetization"> Monetization </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Cost-of-Project"> Cost of Project </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Monetary-Projections"> Monetary Projections </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#a-architecture-layer"> Architecture Layer </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#b-uml-class-diagram"> UML Class Diagram </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#c-domain-diagrams"> Domain Diagrams </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#d-interactionsequence-diagrams-potentially"> Interaction/Sequence Diagrams </a></li>
 
 </ol>
-
-<li> Individual Section </li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/UI-Mockups"> UI Mockups </a></p></li>
 <ol>
 
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/What-Did-You-Need-To-Learn%3F"> What Did You Need To Learn? </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/How-Did-You-Learn-It%3F"> How Did You Learn It? </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/UI-Mockups#a-personas"> Personas </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/UI-Mockups#b-mockups"> Mockups </a></li>
 
 </ol>
 
-<li> Meeting Minutes </li>
+</ol>
+
+<li><p> Release Doc (Design) </p></li>
+<ol>
+
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Iteration-Summaries"> Iteration Summaries </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Feature-Summary"> Epics/Feature Summary </a></p></li>
+
+</ol>
+
+<li><p> Frameworks </p></li>
+<ol>
+
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Stack-Explanation"> Stack Explanation </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Softwares-for-IDE's"> Softwares for IDE's </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Frameworks-and-Libraries"> Frameworks and Libraries </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Docker-Info"> Docker Info </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Naming-Conventions"> Naming Conventions </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Testing-Pipeline"> Testing Pipeline </a></p></li>
+
+</ol>
+
+<li><p> Business Model </p></li>
+<ol>
+
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Monetization"> Monetization </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Cost-of-Project"> Cost of Project </a></p></li>
+<ol>
+
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Cost-of-Project#a-planning"> Planning </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Cost-of-Project#b-development"> Development </a></li>
+
+</ol>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Monetary-Projections"> Monetary Projections </a></p></li>
+
+</ol>
+
+<li><p> Individual Section </p></li>
+<ol>
+
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/What-Did-You-Need-To-Learn%3F"> What Did You Need To Learn? </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/How-Did-You-Learn-It%3F"> How Did You Learn It? </a></p></li>
+
+</ol>
+
+<li><p> Meeting Minutes </p></li>
 <ul>
     <li>Iteration 1
         <ul>
@@ -82,12 +117,12 @@
     </li>
 </ul>
 
-<li> Disclaimers </li>
+<li><p> Disclaimers </p></li>
 <ol>
 
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Consent-and-End%E2%80%90User-License-Agreement"> User Consent annd End-User License Agreement </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Legal-and-Ethical-Issues"> Legal and Ethical Issues </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Diversity-Statement"> Diversity Statement </a></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Consent-and-End%E2%80%90User-License-Agreement"> User Consent annd End-User License Agreement </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Legal-and-Ethical-Issues"> Legal and Ethical Issues </a></p></li>
+<li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/Diversity-Statement"> Diversity Statement </a></p></li>
 
 </ol>
 
