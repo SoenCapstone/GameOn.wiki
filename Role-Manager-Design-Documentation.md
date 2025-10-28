@@ -28,4 +28,3 @@ The following diagram illustrates the key entities and relationships within the 
 
 <img width="1272" height="1134" alt="UmlRoleManager drawio" src="https://github.com/user-attachments/assets/eacfbbea-5907-4218-9fe3-d51ee8f29519" />
 
-A
