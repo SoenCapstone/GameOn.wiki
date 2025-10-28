@@ -26,4 +26,4 @@ UML Class Diagram
 
 The following diagram illustrates the key entities and relationships within the Role Manager:
 
-<img width="1195" height="1121" alt="UMLforRoleManager drawio" src="https://github.com/user-attachments/assets/c2a640b4-55dd-4991-ab89-75488048a1a6" />
+<img width="1272" height="1134" alt="UmlRoleManager drawio" src="https://github.com/user-attachments/assets/eacfbbea-5907-4218-9fe3-d51ee8f29519" />
