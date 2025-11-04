@@ -11,4 +11,4 @@ Note taker: Mahmoud Mohamed
 
 ## Action items:
 * Finish up any pending tasks before the deadline.
-* Next meeting Monday, 13th October, 7:30 pm
+* Next meeting Thursday, 16th October, 9:00 pm
