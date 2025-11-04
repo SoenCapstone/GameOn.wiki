@@ -12,4 +12,4 @@ Note taker: Samuel Collette
 
 ## Action items:
 * Finish up any pending tasks and get the PR approved before the deadline.
-* Next meeting Monday, 28th September, 9 pm
+* Next meeting Monday, 9th October, 9 pm
