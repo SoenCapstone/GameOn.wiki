@@ -12,4 +12,4 @@ Note Taker: Renal
 
 ## Action Items:
 * Complete required documentation.
-* Next meeting: Sunday, 10:00 AM
+* Next meeting: Thursday, 6th November, 09:00 PM
