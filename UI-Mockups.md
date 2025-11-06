@@ -4,7 +4,7 @@
 
 **Team Creation, Post, Overview, Games and Board Page**
 
-<img width="1744" height="1030" alt="image" src="https://github.com/user-attachments/assets/521db88c-ad5f-4627-bcec-cfbe6b8c1139" />
+<img width="1200" height="1000" alt="image" src="https://github.com/user-attachments/assets/521db88c-ad5f-4627-bcec-cfbe6b8c1139" />
 
 
 **League Creation, Settings, Overview and Roles & Permissions Page**
