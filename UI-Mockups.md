@@ -1,5 +1,7 @@
 ## a. Personas
 ### Persona 1:
+<img width="415" height="831" alt="image" src="https://github.com/user-attachments/assets/7be65c6a-3ae9-4122-8d2f-5ba4df174859" />
+
 1. Name: Sarah Mendes
 2. Role: League Manager (Community Sports Organizer)
 3. Problems:
