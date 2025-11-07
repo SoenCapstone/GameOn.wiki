@@ -45,23 +45,167 @@
    - A major scheduling error or unhappy team escalates frustrations.
    - A colleague recommends a new platform that "just works."
    - A new season is starting, and she wants to improve the process.
+---
 
+### Persona 2:
+<img width="415" height="831" alt="image" src="https://github.com/user-attachments/assets/6f7a15be-3c0f-474b-a5f7-d83eda317fba" />
+
+1. Name: Jordan Lee
+2. Role: Team Player (Amateur Athlete, Weekend League)
+3. Problems:
+   - Often confused about when and where games are.
+   - Doesn’t get timely updates when schedules or teams change.
+   - Lacks visibility into team communication, performance, or responsibilities.
+   
+4. Pains:
+   - Misses games or arrives late due to unclear communication.
+   - Feels disconnected from team decisions or logistics.
+   - Wastes time scrolling through group chats looking for info.
+
+5. Goals:
+   - Know exactly when and where to be for every game.
+   - Stay updated on team news, changes, and roles.
+   - Contribute to the team and feel involved without extra admin work.
+
+6. Motivations:
+   - Plays to stay fit, have fun, and bond with teammates.
+   - Takes pride in being reliable and showing up prepared.
+   - Wants to feel like part of an organized team — not just a body on the field.
+   - Motivated by seeing progress, stats, or recognition for their contributions.
+
+7. Desired Benefits:
+   - Easy access to upcoming games, team roster, and league standings.
+   - Centralized updates and notifications — no more digging through chats.
+   - Less confusion, fewer no-shows, and smoother team coordination.
+
+8. Objections:
+   - Won’t use something if it feels like too much effort or another app to download.
+   - Avoids platforms that look “too corporate” or overcomplicated.
+   - Skeptical if teammates don’t all commit to using it too.
+
+9. Context:
+   - Uses apps like WhatsApp, Instagram, and calendar reminders to stay updated.
+   - Not heavily involved in team management — just wants clean, quick access to info.
+   - May play in multiple leagues or teams, adding to the confusion.
+
+10. Triggers:
+   - Misses a game or arrives at the wrong venue due to miscommunication.
+   - Coach/Manager introduces a new tool and asks everyone to join.
+   - Starts a new season and wants to stay more on top of things.
+
+---
+
+### Persona 3:
+<img width="415" height="831" alt="image" src="https://github.com/user-attachments/assets/0d79c4b3-0494-448c-880a-a72ebfbc231d" />
+
+1. Name: Amina Tremblay
+2. Role: Casual Browser (Community Member, Local Sports Enthusiast)
+3. Problems:
+   - Hard to find local sports events or leagues to follow or join casually.
+   - No central place to explore local amateur sports schedules, updates, or highlights.
+   - Existing league websites or tools are outdated, clunky, or not mobile-friendly.
+
+4. Pains:
+   - Feels left out of local sports unless she’s already “in the loop.”
+   - Gets interested in a league or event too late—after registration or season start.
+   - Often finds incomplete or outdated information when searching online.
+
+5. Goals:
+   - Discover local sports leagues and games happening nearby.
+   - Learn more about how to get involved as a fan, volunteer, or future player.
+   - Easily browse teams, standings, or game times without needing an account.
+
+6. Motivations:
+   - Loves supporting local teams and community events.
+   - Looking for ways to stay socially connected, maybe join later.
+   - Finds joy in casual spectating and being part of a lively, organized sports scene.
+   - May be considering enrolling a child or friend in a league and wants to explore first.
+
+7. Desired Benefits:
+   - Easy, intuitive browsing without account creation or commitment.
+   - Clean access to game schedules, team profiles, and league standings.
+   - Confidence that the info is up-to-date and relevant to her location.
+
+8. Objections:
+   - Won’t engage if browsing is gated by logins or clunky interfaces.
+   - Loses trust if info looks outdated, inaccurate, or inconsistent.
+   - Avoids platforms that look “too much like admin tools” or too focused on players only.
+
+9. Context:
+   - Stumbles upon GameOn through word of mouth, local event promotion, or shared links.
+   - Often uses mobile, not desktop, for browsing.
+   - May casually follow multiple local sports scenes—basketball, soccer, cricket, etc.
+
+10. Triggers:
+   - Sees a game happening nearby and wonders how to learn more or attend.
+   - A friend sends a link to check out a league or upcoming event.
+   - Actively looking for local leagues to join or enroll someone in.
+
+---
+
+### Persona 4:
+<img width="415" height="831" alt="image" src="https://github.com/user-attachments/assets/c40a5802-9a8d-4ace-81eb-c7a484964c5a" />
+
+1. Name: Carlos Johnson
+2. Role: Platform Admin (System Moderator & User Support for GameOn)
+3. Problems:
+   - Has to manually resolve user issues like login problems, abuse reports, or data inconsistencies.
+   - Struggles with unclear visibility into league or user behavior across the platform.
+   - Receives vague or incomplete issue reports with no tools to quickly trace root causes.
+
+4. Pains:
+   - Constant interruptions from repetitive user tickets.
+   - Pressure from both users and stakeholders to keep the platform stable, secure, and fair.
+   - Lacks a clear dashboard or automated alerts when something’s going wrong.
+
+5. Goals:
+   - Maintain the integrity, reliability, and fairness of the platform.
+   - Resolve user issues quickly and efficiently.
+   - Ensure smooth onboarding, access management, and content moderation.
+
+6. Motivations:
+   - Feels ownership of the platform’s stability and user satisfaction.
+   - Wants to be proactive — fix things before they become user complaints.
+   - Takes pride in being a “ghost hero” — invisible to most users, but essential to their experience.
+   - Enjoys building efficient systems and processes that reduce manual work over time.
+
+7. Desired Benefits:
+   - Access to robust admin dashboards with audit trails, usage logs, and user reports.
+   - Tools to manage permissions, deactivate abusive users, and resolve disputes.
+   - Automation for routine tasks (e.g. verifying accounts, flagging suspicious activity).
+
+8. Objections:
+   - Dislikes platforms with limited backend visibility or no admin tooling.
+   - Wary of systems with poor error messaging or vague bug reports.
+   - Frustrated by a dev team that deprioritizes admin experience.
+
+9. Context:
+   - Likely a technical or semi-technical person with a background in QA, IT, or ops.
+   - Collaborates with developers, product managers, and sometimes legal or compliance.
+   - Uses tools like Slack, Jira, and internal dashboards to track and resolve issues.
+
+10. Triggers:
+   - A wave of user complaints about a bug or outage.
+   - A serious abuse or harassment report from within a league.
+   - A new feature rollout that requires backend oversight and support.
 
 ## b. Mockups
 
 **Team Creation, Post, Overview, Games and Board Page**
-
+-> Associated persona: Jordan Lee (Team Player) & Carlos Johnson (Platform Admin)
 <img width="1200" height="1000" alt="image" src="https://github.com/user-attachments/assets/521db88c-ad5f-4627-bcec-cfbe6b8c1139" />
 
 
 **League Creation, Settings, Overview and Roles & Permissions Page**
--> Associated persona: Sarah Mendes (League Manager)
+-> Associated persona: Sarah Mendes (League Manager), Jordan Lee (Team Player) & Carlos Johnson (Platform Admin)
 <img width="967" height="924" alt="Screenshot 2025-11-05 at 8 09 21 PM" src="https://github.com/user-attachments/assets/293824bc-1865-4ed4-a040-a351f87b939e" />
 
 **Home Page, Browse Page & Search**
+-> Associated persona: Sarah Mendes (League Manager), Jordan Lee (Team Player), Amina Tremblay (Casual Browser) & Carlos Johnson (Platform Admin)
 <img src="https://github.com/user-attachments/assets/71bb2dce-0cf1-40c2-b104-6d12bdbedbf4" />
 
 
 **Welcome Page, Login & Create Account**
+-> Associated persona: Sarah Mendes (League Manager), Jordan Lee (Team Player), Amina Tremblay (Casual Browser) & Carlos Johnson (Platform Admin)
 <img src="https://github.com/user-attachments/assets/69ab2a3c-8419-40d7-844e-2e4aadcab7fa" />
 
