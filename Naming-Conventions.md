@@ -1,4 +1,4 @@
-# Naming Conventions
+
 
 To maintain clarity and consistency across the GameOn project, we follow a set of simple and unified naming conventions. These rules apply to all code, folders, commits, and branches, and are meant to make the project more readable, easier to navigate, and consistent for everyone contributing.
 
