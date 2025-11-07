@@ -6,29 +6,28 @@
 2. Role: League Manager (Community Sports Organizer)
 3. Problems:
    - Manually coordinating players, venues, and schedules wastes time.
-   - Communication is fragmented across tools (WhatsApp, email, spreadsheets).
-   - Roles and responsibilities within teams are unclear or unmanaged.
+   - Communication is separated through different tools (WhatsApp, email, spreadsheets).
+   - Roles and responsibilities in teams are not clear or not managed well.
 
 4. Pains:
-   - Double bookings or miscommunications lead to public embarrassment.
+   - Double bookings or miscommunications cause public embarrassment.
    - Players complain about last-minute changes and lack of updates.
-   - Burnout from repetitive admin work, especially across multiple leagues.
+   - Burnout from repetition of admin work, especially doing the same work with multiple leagues.
 
 5. Goals:
-   - Run a smooth, professional league with minimal manual overhead.
-   - Build a reliable system that scales across seasons and teams.
+   - Run a smooth and professional league with minima overhead that is manual.
+   - Build a system that is reliable by scaling across seasons and teams.
    - Focus more on community engagement and less on admin tasks.
 
 6. **Motivations:**
    - Passionate about community sports and wants leagues to feel organized and fun.
-   - Wants to be seen as a capable, trusted organizer in her community.
+   - Wants to be known as a capable and trusted organizer in her community.
    - Driven by pride in running well-organized events that players love coming back to.
-   - Values efficiency—wants her evenings back from admin work.
-   - Seeks tools that make her role easier without needing constant tech support.
+   - Wants tools that make her role easier without having to need constant tech support.
 
 7. Desired Benefits:
-   - Save hours each week with centralized scheduling and communication.
-   - Avoid chaos and complaints—have players trust her systems.
+   - Save hours each week with scheduling and communication that are centralized.
+   - Avoid chaos and complaints by having players trusting her systems.
    - Gain peace of mind knowing everything is under control and easy to access.
 
 8. Objections:
@@ -38,13 +37,13 @@
 
 9. Context:
    - She’s resourceful and tech-aware but not a tech expert.
-   - Uses a mix of Google Sheets, WhatsApp, Facebook groups, and PDFs.
+   - Uses a mix of Google Sheets, WhatsApp, Facebook groups and PDFs.
    - Has tried apps like TeamSnap but found them limited to team-level management.
 
 10. Triggers:
    - A major scheduling error or unhappy team escalates frustrations.
    - A colleague recommends a new platform that "just works."
-   - A new season is starting, and she wants to improve the process.
+   - A new season is starting and she wants to improve the process.
 ---
 
 ### Persona 2:
@@ -55,28 +54,28 @@
 3. Problems:
    - Often confused about when and where games are.
    - Doesn’t get timely updates when schedules or teams change.
-   - Lacks visibility into team communication, performance, or responsibilities.
+   - Lacks visibility into team communication, performance or responsibilities.
    
 4. Pains:
-   - Misses games or arrives late due to unclear communication.
+   - Misses games or arrives late because of unclear communication.
    - Feels disconnected from team decisions or logistics.
    - Wastes time scrolling through group chats looking for info.
 
 5. Goals:
    - Know exactly when and where to be for every game.
-   - Stay updated on team news, changes, and roles.
+   - Stay updated on team news, changes and roles.
    - Contribute to the team and feel involved without extra admin work.
 
 6. Motivations:
-   - Plays to stay fit, have fun, and bond with teammates.
+   - Plays to stay fit, have fun and bond with teammates.
    - Takes pride in being reliable and showing up prepared.
-   - Wants to feel like part of an organized team — not just a body on the field.
-   - Motivated by seeing progress, stats, or recognition for their contributions.
+   - Wants to feel like part of an organized team, not just a body on the field.
+   - Motivated by seeing progress, stats or recognition for their contributions.
 
 7. Desired Benefits:
-   - Easy access to upcoming games, team roster, and league standings.
-   - Centralized updates and notifications — no more digging through chats.
-   - Less confusion, fewer no-shows, and smoother team coordination.
+   - Easy access to upcoming games, team roster and league standings.
+   - Centralized updates and notifications (no more digging through chats).
+   - Less confusion, fewer no-shows and team coordination that is smoother.
 
 8. Objections:
    - Won’t use something if it feels like too much effort or another app to download.
@@ -84,12 +83,12 @@
    - Skeptical if teammates don’t all commit to using it too.
 
 9. Context:
-   - Uses apps like WhatsApp, Instagram, and calendar reminders to stay updated.
-   - Not heavily involved in team management — just wants clean, quick access to info.
-   - May play in multiple leagues or teams, adding to the confusion.
+   - Uses apps like WhatsApp, Instagram and calendar reminders to stay updated.
+   - Not heavily involved in team management (just wants clean and quick access to info).
+   - May play in multiple leagues or teams, which adds confusion.
 
 10. Triggers:
-   - Misses a game or arrives at the wrong venue due to miscommunication.
+   - Misses a game or arrives at the wrong venue because of miscommunication.
    - Coach/Manager introduces a new tool and asks everyone to join.
    - Starts a new season and wants to stay more on top of things.
 
@@ -102,7 +101,7 @@
 2. Role: Casual Browser (Community Member, Local Sports Enthusiast)
 3. Problems:
    - Hard to find local sports events or leagues to follow or join casually.
-   - No central place to explore local amateur sports schedules, updates, or highlights.
+   - No central place to explore local amateur sports schedules, updates or highlights.
    - Existing league websites or tools are outdated, clunky, or not mobile-friendly.
 
 4. Pains:
@@ -112,29 +111,29 @@
 
 5. Goals:
    - Discover local sports leagues and games happening nearby.
-   - Learn more about how to get involved as a fan, volunteer, or future player.
-   - Easily browse teams, standings, or game times without needing an account.
+   - Learn more about how to get involved as a fan, volunteer or future player.
+   - Easily browse teams, standings or game times.
 
 6. Motivations:
    - Loves supporting local teams and community events.
    - Looking for ways to stay socially connected, maybe join later.
-   - Finds joy in casual spectating and being part of a lively, organized sports scene.
+   - Finds joy in casual spectating and being part of a lively sports scene that is organized.
    - May be considering enrolling a child or friend in a league and wants to explore first.
 
 7. Desired Benefits:
-   - Easy, intuitive browsing without account creation or commitment.
-   - Clean access to game schedules, team profiles, and league standings.
+   - Easy and intuitive browsing without account creation or commitment.
+   - Clean access to game schedules, team profiles and league standings.
    - Confidence that the info is up-to-date and relevant to her location.
 
 8. Objections:
-   - Won’t engage if browsing is gated by logins or clunky interfaces.
-   - Loses trust if info looks outdated, inaccurate, or inconsistent.
+   - Won’t engage if browsing is gated or has clunky interfaces.
+   - Loses trust if info looks outdated, inaccurate or inconsistent.
    - Avoids platforms that look “too much like admin tools” or too focused on players only.
 
 9. Context:
-   - Stumbles upon GameOn through word of mouth, local event promotion, or shared links.
+   - Stumbles upon GameOn through word of mouth, local event promotion or shared links.
    - Often uses mobile, not desktop, for browsing.
-   - May casually follow multiple local sports scenes—basketball, soccer, cricket, etc.
+   - May casually follow multiple local sports scenes like basketball, soccer, basball, etc.
 
 10. Triggers:
    - Sees a game happening nearby and wonders how to learn more or attend.
@@ -149,40 +148,40 @@
 1. Name: Carlos Johnson
 2. Role: Platform Admin (System Moderator & User Support for GameOn)
 3. Problems:
-   - Has to manually resolve user issues like login problems, abuse reports, or data inconsistencies.
-   - Struggles with unclear visibility into league or user behavior across the platform.
+   - Has to manually resolve user issues like login problems, abuse reports or data inconsistencies.
+   - Struggles with unclear visibility into league or user behaviour across the platform.
    - Receives vague or incomplete issue reports with no tools to quickly trace root causes.
 
 4. Pains:
    - Constant interruptions from repetitive user tickets.
-   - Pressure from both users and stakeholders to keep the platform stable, secure, and fair.
+   - Pressure from both users and stakeholders to keep the platform stable, secure and fair.
    - Lacks a clear dashboard or automated alerts when something’s going wrong.
 
 5. Goals:
-   - Maintain the integrity, reliability, and fairness of the platform.
+   - Maintain the integrity, reliability and fairness of the platform.
    - Resolve user issues quickly and efficiently.
-   - Ensure smooth onboarding, access management, and content moderation.
+   - Ensure smooth onboarding, access management and content moderation.
 
 6. Motivations:
    - Feels ownership of the platform’s stability and user satisfaction.
-   - Wants to be proactive — fix things before they become user complaints.
-   - Takes pride in being a “ghost hero” — invisible to most users, but essential to their experience.
+   - Wants to be proactive by fixing things before they become user complaints.
+   - Takes pride in being a “ghost hero” (invisible to most users, but essential to their experience).
    - Enjoys building efficient systems and processes that reduce manual work over time.
 
 7. Desired Benefits:
-   - Access to robust admin dashboards with audit trails, usage logs, and user reports.
-   - Tools to manage permissions, deactivate abusive users, and resolve disputes.
-   - Automation for routine tasks (e.g. verifying accounts, flagging suspicious activity).
+   - Access to robust admin dashboards with trails, usage logs and user reports.
+   - Tools to manage permissions, deactivate abusive users and resolve disputes.
+   - Automation for routine tasks (like verifying accounts, flagging suspicious activity).
 
 8. Objections:
    - Dislikes platforms with limited backend visibility or no admin tooling.
-   - Wary of systems with poor error messaging or vague bug reports.
+   - Worried of systems with poor error messaging or vague bug reports.
    - Frustrated by a dev team that deprioritizes admin experience.
 
 9. Context:
-   - Likely a technical or semi-technical person with a background in QA, IT, or ops.
-   - Collaborates with developers, product managers, and sometimes legal or compliance.
-   - Uses tools like Slack, Jira, and internal dashboards to track and resolve issues.
+   - Likely a technical or semi-technical person with a background in QA or IT.
+   - Collaborates with developers, product managers and sometimes legal or compliance.
+   - Uses tools like Slack, Jira and internal dashboards to track and resolve issues.
 
 10. Triggers:
    - A wave of user complaints about a bug or outage.
