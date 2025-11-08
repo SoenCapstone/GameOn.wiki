@@ -208,6 +208,23 @@ Associated persona: Jordan Lee (Team Player) & Carlos Johnson (Platform Admin)
 
 Associated persona: Sarah Mendes (League Manager), Jordan Lee (Team Player) & Carlos Johnson (Platform Admin)
 
+League Management Screens
+
+1. Leagues List: Shows all leagues the user is in, with quick access to create a new one.
+
+2. Create League: Form to set the league name, description, sport, max teams, and visibility.
+
+3. Sport Selector: Pop-up menu for choosing the sport type (Soccer, Basketball, Volleyball).
+
+4. Standings View: Displays rankings, points, and team stats for the selected league.
+
+5. Upcoming Matches: Lists upcoming games with teams, dates, and venues.
+
+6. Teams View: Grid layout showing all teams in the league with their badges or initials.
+
+7. League Settings: Lets managers edit league info, adjust settings, or delete the league.
+
+8. Roles & Permissions: Defines what each role (Admin, Coach, Player) can do within the league.
 
 <img width="967" height="924" alt="Screenshot 2025-11-05 at 8 09 21 PM" src="https://github.com/user-attachments/assets/293824bc-1865-4ed4-a040-a351f87b939e" />
 
