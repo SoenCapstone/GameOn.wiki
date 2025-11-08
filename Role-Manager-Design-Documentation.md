@@ -1,7 +1,10 @@
 ## Overview
 
-The Role Manager is responsible for managing user access levels and permissions throughout the GameOn platform.
-It defines roles (e.g., Admin, Coach, Player) and associates them with specific permissions such as creating leagues, editing teams, or viewing stats.
+The Role Manager is an independent microservice responsible for managing user access levels and permissions across the GameOn platform.
+It implements a Role-Based Access Control (RBAC) model, defining roles (e.g., Admin, Coach, Player) and associating them with permissions (e.g., CREATE_LEAGUE, EDIT_TEAM, VIEW_STATS).
+
+Instead of storing roles directly in the User entity, all user-role relationships are managed through RoleAssignments, making sure full separation between user data and access control logic.
+
 
 
 ## System Components
