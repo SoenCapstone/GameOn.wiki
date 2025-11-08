@@ -36,6 +36,9 @@ PermissionRepository: Handles storage and lookup of permissions.
 
 UserService: External service used for fetching user data in a read-only manner, ensuring microservice decoupling.
 
+## Architecture Summary
+
+The Role Manager functions as its own microservice, independent from the User Service. All role-related data (assignments, validation, and permissions) are managed within this service. Roles are not stored in the User entity instead, they are resolved through RoleAssignment. This architecture supports both global roles and contextual roles at the league or team level. The RoleManagerService only depends on: RoleRepository, PermissionRepository, RoleAssignmentRepositoryand UserService.
 
 ## UML Class Diagram
 
