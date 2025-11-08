@@ -72,7 +72,7 @@
 
 ---
 
-## c. Total Cost
+## Total Cost
 
 | Phase       | Story Points | Hours     | Cost (CAD)      |
 | ----------- | ------------ | --------- | --------------- |
