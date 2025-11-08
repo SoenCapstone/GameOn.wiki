@@ -15,7 +15,7 @@ This diagram illustrates the main classes and relationships that define how user
 ---
 
 ## Diagram
-<img width="2690" height="4826" alt="java" src="https://github.com/user-attachments/assets/44b16fbb-df21-4a87-b6bc-1a2a08d3444d" />
+<img width="1500" height="1700" alt="java" src="https://github.com/user-attachments/assets/44b16fbb-df21-4a87-b6bc-1a2a08d3444d" />
 
 
 
