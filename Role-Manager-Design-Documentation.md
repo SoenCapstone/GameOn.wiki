@@ -9,21 +9,33 @@ Instead of storing roles directly in the User entity, all user-role relationship
 
 ## System Components
 
-User: Represents a platform member; can hold multiple roles.
 
-Role: A logical grouping of permissions (e.g., Admin, Coach, Player).
+OwnerEntity: Abstract base class representing any entity that can own a league.
 
-Permission: A specific action a role is allowed to perform (e.g., CREATE_LEAGUE, EDIT_SCHEDULE).
+User: Inherits from OwnerEntity. Represents a platform member and includes authentication details.
 
-League: Represents a sports league owned by a user or organization and composed of teams.
+Role: Represents a named grouping of permissions such as Admin, Coach, or Player.
 
-Team: Represents a collection of users participating in a league.
+Permission: Defines specific actions that a role can perform.
 
-RoleManagerService: Handles role assignment, removal, and permission validation logic.
+League: Represents a sports league owned by a User or organization. A league can contain multiple teams.
 
-RoleController: Exposes REST endpoints for managing roles and permissions.
+Team: Represents a group of users participating within a league.
 
-Repositories: Provide CRUD access to User, Role, and Permission entities.
+RoleAssignment: Connects User, Role, and optionally a League or Team. This enables contextual permissions.
+
+RoleManagerService: Core microservice that manages role assignments, role removal, and permission validation.
+
+RoleController: REST controller that exposes API endpoints for role and permission management.
+
+RoleAssignmentRepository: Provides CRUD access for managing RoleAssignment entities.
+
+RoleRepository: Handles persistence and retrieval of available roles.
+
+PermissionRepository: Handles storage and lookup of permissions.
+
+UserService: External service used for fetching user data in a read-only manner, ensuring microservice decoupling.
+
 
 ## UML Class Diagram
 
