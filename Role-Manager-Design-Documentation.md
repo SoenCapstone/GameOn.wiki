@@ -26,5 +26,6 @@ Repositories: Provide CRUD access to User, Role, and Permission entities.
 
 The following diagram illustrates the key entities and relationships within the Role Manager system:
 
-<img width="1272" height="1134" alt="UmlRoleManager drawio" src="https://github.com/user-attachments/assets/eacfbbea-5907-4218-9fe3-d51ee8f29519" />
+<img width="1448" height="409" alt="Screenshot 2025-11-05 at 5 58 19 PM" src="https://github.com/user-attachments/assets/469a4084-d24b-41ec-aff1-d2fa3caaee49" />
+
 
