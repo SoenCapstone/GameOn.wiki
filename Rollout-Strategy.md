@@ -1,57 +1,56 @@
 ## a. Security
 
-The rollout strategy prioritizes protecting user data, authentication tokens, and environment secrets throughout the deployment lifecycle.
+The rollout plan focuses on keeping all user data, tokens, and system information safe during deployment.  
 
-All sensitive credentials (API keys, database URLs, Clerk tokens, etc.) are securely managed through environment files and **GitHub Secrets** within CI/CD workflows.  
-The system enforces **HTTPS-only communication** to ensure secure data exchange between frontend and backend services.  
-**Clerk authentication** handles secure session management, token validation, and user identity across all platforms.  
-**Role-based access control (RBAC)** is enforced through the Role Manager service, allowing only authorized roles (Admin, Coach, Player) to access restricted endpoints.  
-The **API Gateway** (Spring Boot) serves as a unified entry point for all frontend requests, handling centralized authentication and authorization while protecting the internal **Go microservices** (e.g., user-service, team-service) from direct exposure.  
-Each microservice runs in an **isolated Docker container**, minimizing cross-service vulnerabilities.  
-Additionally, **Dependabot** and **CodeQL scanning** are enabled on GitHub to automatically detect dependency vulnerabilities and security risks.
+All important credentials (like API keys, database URLs, and Clerk tokens) are stored securely using environment files and **GitHub Secrets**.  
+The system uses **HTTPS** to make sure all communication between the app and the backend is protected.  
+**Clerk** manages user authentication and makes sure only verified users can log in and stay connected securely.  
+**Role-based access control (RBAC)** is used to control who can do what in the app (for example, Admin, Coach, Player).  
+The **API Gateway** built in Spring Boot handles all requests from the app and checks permissions before allowing access to any of the **Go microservices**.  
+Each service runs inside its own **Docker container** to keep things separate and safe.  
+We also use **Dependabot** and **CodeQL** in GitHub to automatically find and alert us about security issues or vulnerable dependencies.
 
 **Main Risk:**  
-Unauthorized access or credential exposure during the migration from Keycloak to Clerk.
+There was a risk of exposing credentials or mismanaging authentication when switching from Keycloak to Clerk.
 
 **Mitigation:**  
-This risk was mitigated by refactoring the entire authentication flow early in the project (PR #136).  
-Tokens are validated at the API Gateway, and all secrets are injected securely from GitHub.  
-Authentication is now fully handled by Clerk’s SDK and backend token verification middleware, preventing misuse or insecure session handling.
+We fixed this by moving all tokens and secrets into secure GitHub storage and refactoring the authentication flow early in the project #136  
+The API Gateway now verifies every request, and Clerk handles authentication end-to-end, reducing the risk of token leaks or insecure sessions.
 
 ---
 
 ## b. Performance
 
-The GameOn platform is designed to be efficient and scalable, ensuring optimal performance across all environments.
+The goal is to make sure GameOn runs smoothly and quickly for all users.  
 
-The system runs all microservices using **Docker Compose**, guaranteeing consistent configurations during local and test deployments.  
-**Load testing** is performed using **JMeter** to simulate concurrent users performing real actions, such as team creation or league management.  
-**Caching and Gateway routing** help reduce latency and improve overall response time.  
-Each Go microservice is optimized for lightweight concurrency and efficient REST handling.  
-The **frontend (React Native/Expo)** uses lazy loading, static bundling, and component-level rendering to improve app responsiveness.  
-**GitHub Actions** automates all testing, including unit, integration, and end-to-end (E2E) validation.  
-**SonarCloud** enforces quality gates, code coverage, and performance metrics before merges.
+The app uses **Docker Compose** to run all microservices in a stable and consistent way across different setups.  
+**JMeter** is used to test how the system performs with many users at once.  
+The **API Gateway** helps reduce response time by routing requests efficiently and avoiding repeated calls.  
+Each Go service is designed to be fast and lightweight.  
+On the frontend, **React Native/Expo** uses lazy loading and optimized builds so the app opens faster and runs better.  
+**GitHub Actions** runs automated tests (unit, integration, and end-to-end) every time new code is pushed.  
+**SonarCloud** checks performance, code quality, and test coverage before anything is merged.
 
 **Benchmark Target:**  
-The system should comfortably support **100 concurrent users** during load testing with stable API response times below **500 ms**.
+The platform should handle around **100 users at the same time**, with API response times under **500 ms** during tests.
 
 ---
 
 ## c. Deployment Plan
 
-Deployment is executed in multiple stages to ensure a controlled, stable rollout and high-quality releases.
+Deployment is done step by step to make sure everything works correctly before the public release.
 
 ### **Release Phases**
-1. **Stakeholder Release** – internal release for supervisors and leads to verify stability and correctness.  
-2. **Internal Testing** – deployed for the development team to test end-to-end functionality and user experience.  
-3. **Alpha Release** – limited release to trusted non-developer testers for early feedback.  
-4. **Beta Release** – broader test environment for external validation and usability testing.  
-5. **Full Production Release** – final stable rollout after successful testing and approval.
+1. **Stakeholder Release** – first version shared with supervisors to review and approve.  
+2. **Internal Testing** – tested by the team to fix bugs and check main features.  
+3. **Alpha Release** – shared with a small group of trusted testers for feedback.  
+4. **Beta Release** – wider release for more users to test before final launch.  
+5. **Full Production Release** – the final version released after all tests pass.
 
 ### **Infrastructure Overview**
-- **Microservices:** Multiple **Go-based backend services** for user, team, and league management, with a **Spring Boot API Gateway** for centralized routing and authentication.  
-- **CI/CD:** Managed entirely through **GitHub Actions**, automating build, linting, testing, and container deployment workflows.  
-- **Testing & Validation:** Includes **Jest**, **JUnit**, **Cypress**, and **Go test** frameworks across all services.  
-- **Containerization:** Each service builds its own **Docker image**; staging environments are created via Docker Compose for integration testing.  
-- **Monitoring:** Logs and service health checks are performed through the API Gateway and container monitoring tools.  
-- **Rollback Strategy:** Failed deployments automatically revert to the last stable container image and code state to maintain uptime.
+- **Microservices:** Multiple **Go backend services** (like user, team, league) connected through a **Spring Boot API Gateway**.  
+- **CI/CD:** Uses **GitHub Actions** to automatically build, test, and deploy the project.  
+- **Testing:** Automated testing done with **Jest**, **JUnit**, **Cypress**, and **Go test**.  
+- **Containerization:** Each service builds a **Docker image**, and all are tested together in staging before release.  
+- **Monitoring:** Logs and health checks are done through the API Gateway and container logs.  
+- **Rollback:** If deployment fails, GitHub restores the last working version automatically.
