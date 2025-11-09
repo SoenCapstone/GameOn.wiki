@@ -14,7 +14,7 @@ We also use **Dependabot** and **CodeQL** in GitHub to automatically find and al
 There was a risk of exposing credentials or mismanaging authentication when switching from Keycloak to Clerk.
 
 **Mitigation:**  
-We fixed this by moving all tokens and secrets into secure GitHub storage and refactoring the authentication flow early in the project #136  
+We fixed this by moving all tokens and secrets into secure GitHub storage and refactoring the authentication flow early in the project
 The API Gateway now verifies every request, and Clerk handles authentication end-to-end, reducing the risk of token leaks or insecure sessions.
 
 ---
