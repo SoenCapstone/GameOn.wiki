@@ -39,18 +39,30 @@ The platform should handle around **100 users at the same time**, with API respo
 ## c. Deployment Plan
 
 Deployment is done step by step to make sure everything works correctly before the public release.
+Our project uses **GitHub** as the main platform for version control, testing, and integration.  
+Every new feature or change goes through a clean and organized process to make sure the project stays stable.
 
-### **Release Phases**
-1. **Stakeholder Release** – first version shared with supervisors to review and approve.  
-2. **Internal Testing** – tested by the team to fix bugs and check main features.  
-3. **Alpha Release** – shared with a small group of trusted testers for feedback.  
-4. **Beta Release** – wider release for more users to test before final launch.  
-5. **Full Production Release** – the final version released after all tests pass.
+### **Deployment Workflow**
 
-### **Infrastructure Overview**
-- **Microservices:** Multiple **Go backend services** (like user, team, league) connected through a **Spring Boot API Gateway**.  
-- **CI/CD:** Uses **GitHub Actions** to automatically build, test, and deploy the project.  
-- **Testing:** Automated testing done with **Jest**, **JUnit**, **Cypress**, and **Go test**.  
-- **Containerization:** Each service builds a **Docker image**, and all are tested together in staging before release.  
-- **Monitoring:** Logs and health checks are done through the API Gateway and container logs.  
-- **Rollback:** If deployment fails, GitHub restores the last working version automatically.
+1. **Branch Creation**  
+   Each developer works on a separate feature branch (for example, `feature/role-manager` or `fix/login-bug`).  
+   This keeps the `main` branch stable and prevents unfinished code from being merged too early.
+
+2. **Pull Request (PR)**  
+   When a feature is ready, the developer opens a Pull Request (PR) to merge into `main`.  
+   PRs must include a clear description, link to their issue, and screenshots or testing notes when needed.
+
+3. **Automated Checks**  
+   **GitHub Actions** automatically runs all tests and code quality checks:  
+   - Unit and integration tests for Go and Spring Boot  
+   - Frontend tests (Jest, Cypress)  
+   - Static analysis and security scans with SonarCloud and CodeQL  
+   If any test fails, the merge is blocked until the issue is fixed.
+
+4. **Code Review & Approval**  
+   Every PR must be reviewed and approved by at least one teammate before merging.  
+   This ensures code consistency, better readability, and shared understanding.
+
+5. **Merge to Main**  
+   Once approved, the PR is merged into the `main` branch.  
+   GitHub Actions runs one last test suite to confirm that the main build still passes.
