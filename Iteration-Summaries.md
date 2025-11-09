@@ -11,3 +11,5 @@ During this iteration, we managed to completely dockerize the application, a big
 During this iteration, we completed a sign-up/login page as well as some of the basic navigation structures (such as the navbar) for the UI. We also added feature flags into the backend and created many designs for upcoming features such as the role manager.
 
 ## d. Iteration 4
+
+In this iteration, we completed our wiki pages, reworked the backend and completed tasks carried over from past iterations. The main issue tackled in this iteration was the migration of the auth flow from Keycloak to Clerk. After that, a request interceptor was added to make writing post and get requests simpler. The rest of the iteration was spent on updating old components and filling out the documentation.
