@@ -44,4 +44,6 @@ This diagram shows how the team service manages entities like **Team**, **Member
 
 ## c. Domain Diagrams
 
-## d. Interaction/Sequence Diagrams (Potentially)
+## d. Interaction/Sequence Diagrams
+
+(potentially)
