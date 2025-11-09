@@ -1,5 +1,3 @@
-# Rollout Strategy
-
 ## a. Security
 
 The rollout strategy prioritizes protecting user data, authentication tokens, and environment secrets throughout the deployment lifecycle.
