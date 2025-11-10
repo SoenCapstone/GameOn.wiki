@@ -83,3 +83,26 @@ I learned how to use Docker to containerize backend components for consistent lo
 
 ### Authentication with Keycloak
 I explored Keycloak for identity and access management, learning how to configure realms, clients, and user roles for secure authentication. Although the team later transitioned to Clerk, this process strengthened my understanding of authentication flows and integration within microservice-based architectures.
+
+---
+
+# Zachariya Javeri 
+**GitHub:** [zachariyaJaveri](https://github.com/zachariyaJaveri)  
+**Student ID:** 40130266
+
+## What I Needed to Learn  
+
+### Feature Flags (Backend)  
+I learned how to design a **feature flag** system to use in the backend systems. I learned how to create and use annotations in Java.
+
+### GitHub Actions
+I learned about compiling projects using maven in **Github actions**. Including compiling and running the backend tests.
+
+### Github Projects
+I learned how to configure **Github Projects** and the various views that exist for project management.
+
+### SpringBoot
+I learned how SpringBoot projects work, including how the application is started and the philosophy behind module design.
+
+### Maven
+I learned how Maven projects are managed and work. I learned how Maven handles dependencies and packages the application.
