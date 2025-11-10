@@ -92,7 +92,7 @@ Working on this feature taught me how modular design improves flexibility during
 ---
 
 ### GitHub Actions & CodeQL  
-I learned how to configure **GitHub Actions** by studying the **GitHub Docs** at [https://docs.github.com/actions}(https://docs.github.com/actions) and experimenting with different workflow triggers. For **CodeQL**, I followed the **GitHub Security Lab documentation** and tested workflow configurations locally before committing them to the repository.
+I learned how to configure **GitHub Actions** by studying the **GitHub Docs** at [https://docs.github.com/actions](https://docs.github.com/actions) and experimenting with different workflow triggers. For **CodeQL**, I followed the **GitHub Security Lab documentation** and tested workflow configurations locally before committing them to the repository.
 
 **Reflection:**  
 This experience taught me how CI/CD automation enhances team productivity and security. Understanding CodeQL’s static analysis gave me insight into how large organizations maintain secure pipelines and prevent vulnerabilities early in the process.
