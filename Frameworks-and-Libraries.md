@@ -41,18 +41,6 @@ Each library or framework was selected to improve scalability, maintainability, 
 
 ---
 
-## Rationale
-
-These libraries and frameworks were chosen to:
-- **Enhance developer productivity** through abstraction and automation.  
-- **Ensure scalability and modularity**, particularly across microservices and mobile modules.  
-- **Maintain consistency and reliability** with proven, well-supported tools.  
-- **Simplify testing and CI/CD** using standardized tools compatible with GitHub Actions and SonarQube.  
-
-Collectively, these components enable a maintainable, performant, and secure architecture that supports long-term growth and easy collaboration.
-
----
-
 ## Reference
 
 - [Spring Boot Documentation](https://docs.spring.io/spring-boot/docs/current/reference/html/)  
