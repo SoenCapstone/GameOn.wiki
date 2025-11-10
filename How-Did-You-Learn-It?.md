@@ -61,3 +61,56 @@ I learned about **Glass UI effects** by watching tutorials and reading the **Exp
 
 **Reflection:**  
 This experience allowed me to combine technical implementation with creativity. It showed me how front-end aesthetics can elevate user perception and make an app feel more polished.
+
+---
+
+# Lara Louka  
+**GitHub:** [laraxl](https://github.com/laraxl)  
+**Student ID:** 40227840  
+
+## How I Learned It  
+
+To acquire the skills and knowledge required for my contributions to the **GameOn** project, I used a mix of official documentation, peer collaboration, and hands-on experimentation through GitHub workflows and frontend development.
+
+---
+
+### Role Manager (RBAC System)  
+I learned how to design and document the **Role-Based Access Control (RBAC)** system by looking at examples of permission-based systems and studying UML diagrams. I used tools like **PlantUML** and **draw.io** to show how roles and permissions connect and work together.
+
+
+**Reflection:**  
+This process helped me understand how to turn design ideas into real features. I learned that setting up user roles early in development helps avoid access issues and keeps the system more secure and organized.
+
+---
+
+### Feature Flags (Frontend)  
+I learned about feature flag systems by studying **React Context API** and reading documentation on **conditional rendering** and **state management**. I also analyzed how large-scale applications like LaunchDarkly handle dynamic feature toggling to inform our project’s frontend approach. [https://launchdarkly.com/core-services/releases/](https://launchdarkly.com/core-services/releases/)
+
+**Reflection:**  
+Working on this feature taught me how modular design improves flexibility during development. I also learned how good it is to have a clean, maintainable code when introducing UI logic.
+
+---
+
+### GitHub Actions & CodeQL  
+I learned how to configure **GitHub Actions** by studying the **GitHub Docs** at [https://docs.github.com/actions}(https://docs.github.com/actions) and experimenting with different workflow triggers. For **CodeQL**, I followed the **GitHub Security Lab documentation** and tested workflow configurations locally before committing them to the repository.
+
+**Reflection:**  
+This experience taught me how CI/CD automation enhances team productivity and security. Understanding CodeQL’s static analysis gave me insight into how large organizations maintain secure pipelines and prevent vulnerabilities early in the process.
+
+---
+
+### UML Design & Wiki Documentation  
+I improved my UML and documentation skills by referring to **UML diagram standards** and reviewing previous design examples within the team. I practiced translating technical logic into diagrams and detailed written explanations for the Wiki pages.
+
+**Reflection:**  
+Through this process, I learned that good documentation is as important as the code itself. Clear visuals and concise explanations made it easier for teammates to understand the system architecture and maintain consistency across modules.
+
+---
+
+### Figma Mockups & UX Review  
+I improved my design and UX skills by using **Figma Community templates** and learning how to keep designs consistent across different screens. I also worked with my teammates to make sure the design matched for pages like **Leagues**, **Roles**, and **Security Settings**.
+
+**Reflection:**  
+This taught me how design thinking is important to development. Paying attention to spacing, color, and flow improved my understanding of how user experience directly impacts engagement and accessibility.
+
+---
