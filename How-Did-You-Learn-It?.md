@@ -63,7 +63,7 @@ I learned about **Glass UI effects** by watching tutorials and reading the **Exp
 This experience allowed me to combine technical implementation with creativity. It showed me how front-end aesthetics can elevate user perception and make an app feel more polished.
 
 # Lara Louka  
-**GitHub:** [LaraLouka](https://github.com/LaraLouka)  
+**GitHub:** [laraxl](https://github.com/laraxl)  
 **Student ID:** 4027840
 
 ## What I Needed to Learn  
