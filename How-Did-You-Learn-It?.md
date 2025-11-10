@@ -150,3 +150,39 @@ I researched into [Maven CLI commands](https://maven.apache.org/guides/getting-s
 
 **Reflections:**
 The commands themselves are not that complicated, but using them in a continuous integration context adds a layer of complexity to it. A local version of a command does not always translate to a proper CI command.
+
+---
+
+# Renal Wasouf  
+**GitHub:** [RenalWasouf](https://github.com/RenalWasouf)  
+**Student ID:** 40190708  
+
+## How I Learned It  
+
+The way I learned what I needed to learn was through a combination of online tutorials, official documentation, experimentation and simply asking my peers. 
+
+---
+
+### Liquid Glass Effect and Expo Swift UI  
+I read the **official Expo UI documentation**, watched online tutorials and experimented with the library to create a prototype of the search page. Later I ended up adopting **Liquid Glass Effect** and learning it the same way.  
+
+**Reflection:**  
+This gave me a deeper understanding of how these components work and interact with other components, allowing me to confidently work with the libraries and review code using them.
+
+---
+
+### Frontend-Backend Integration  
+I learned the basics of these interactions by experimenting and asking my peers for help.  
+
+**Reflection:**  
+This helped me understand the project on a deeper level and allowed me to complete my tasks as well as I can.
+
+---
+
+### TanStack Query & Axios 
+I learned TanStack Query and axios through the **official documentation** and experimentation to understand how to fetch data with them.  
+
+**Reflection:**  
+These libraries proved to make the process much simpler and learning them will be a great asset to me professionally.
+
+---
