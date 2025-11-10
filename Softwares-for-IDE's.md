@@ -36,7 +36,7 @@ Maven / npm Latest Build
 Docker Latest stable Containerization for local DB
 
 ***
-## References
+## Reference
 [IntelliJ IDEA](https://www.jetbrains.com/idea/resources/)
 
 [Visual Studio Code](https://code.visualstudio.com/docs)
