@@ -127,3 +127,24 @@ I learned how to design and explain a Role-Based Access Control (RBAC) system. I
   
 ### Database Tables & Internal Sports Structure
 To complete the internal sports structure, I learned how to design and create PostgreSQL tables and populate them with accurate data. Ensuring our database contains all sports and their corresponding team sizes.
+
+---
+
+# Renal Wasouf  
+**GitHub:** [RenalWasouf](https://github.com/RenalWasouf)  
+**Student ID:** 40190708  
+
+## What I Needed to Learn  
+
+I had to learn new libraries for frontend development, and how to interact with backend services and databases to connect frontend to backend.
+
+### Glass UI with Expo Swift  
+I experimented with **Glass UI effects** and **Expo Swift UI** to follow the desigen we had planned for the app.
+
+### Frontend-Backend Integration  
+I learned the basics of how the backend interacts with the frontend through APIs so that I could have the frontend communicate with the backend correctly.
+
+### TanStack Query & Axios  
+I learned how to use **TanStack Query** and **Axios** to efficiently fetch data from the backend.
+
+---
