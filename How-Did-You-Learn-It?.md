@@ -115,8 +115,6 @@ This taught me how design thinking is important to development. Paying attention
 
 ---
 
----
-
 # Zachariya Javeri 
 **GitHub:** [zachariyaJaveri](https://github.com/zachariyaJaveri)  
 **Student ID:** 40130266
