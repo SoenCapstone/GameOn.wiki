@@ -55,3 +55,31 @@ I contributed to **Figma mockups** and **UX reviews** for pages such as **League
 
 ---
 
+# Danny Mousa 
+**GitHub:** [F4KER-X](https://github.com/F4KER-X)  
+**Student ID:** 40226912
+
+## What I Needed to Learn  
+
+During the backend development of the GameOn project, I needed to acquire several new technical skills and deepen my understanding of backend development concepts to effectively contribute to the system’s core services and infrastructure.
+
+### Spring Boot and Microservice Development 
+I learned how to develop RESTful backend services using Spring Boot, focusing on principles such as dependency injection, layered architecture, and controller–service–repository design patterns. I applied this knowledge to help implementing the User microservice, which handled user management and authentication integration.
+
+### React Native with Expo  
+I learned how to develop using **React Native (Expo)**, understanding how its components and structure differ from standard React. This was crucial for building and styling our mobile interface.
+
+### Service Discovery and Configuration Management 
+To enable communication between distributed services, I studied Spring Cloud Netflix Eureka for service discovery and Spring Cloud Config for centralized configuration. This experience helped me understand how microservices interact dynamically and how to manage environment-specific configurations efficiently.
+
+### API Gateway Integration 
+I gained experience working with Spring Cloud Gateway, learning how it centralizes routing, load balancing, and authentication across different microservices. I assisted in configuring the gateway to properly route API calls and manage access between the frontend and backend layers.
+
+### Spring Boot Fundamentals  
+I studied the basics of **Spring Boot** to understand how the backend interacts with the frontend through APIs. This helped me debug integration issues and improve communication between both layers.
+
+### Containerization and Environment Setup
+I learned how to use Docker to containerize backend components for consistent local development. I created Docker images for PostgreSQL and developed the initial Docker Compose configuration to manage multiple services, including the database and authentication service. This provided the team with a reproducible and isolated development environment.
+
+### Authentication with Keycloak
+I explored Keycloak for identity and access management, learning how to configure realms, clients, and user roles for secure authentication. Although the team later transitioned to Clerk, this process strengthened my understanding of authentication flows and integration within microservice-based architectures.
