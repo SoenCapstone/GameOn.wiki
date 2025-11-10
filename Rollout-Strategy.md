@@ -110,7 +110,7 @@ If a deployment introduces a problem or fails tests:
 - The main branch stays stable since all merges must pass testing and review before deployment.
 
 
-### Deployment and Release Diagram
+## Deployment and Release Diagram
 
 
 <img width="762" height="1574" alt="image" src="https://github.com/user-attachments/assets/cdca6f7a-77c2-4538-9bfb-3bd99b8c51e8" />
