@@ -18,7 +18,6 @@ There was a risk of exposing credentials or mismanaging authentication when swit
 We fixed this by moving all tokens and secrets into secure GitHub storage and refactoring the authentication flow early in the project.  
 The API Gateway now verifies every request, and Clerk handles authentication end-to-end, reducing the risk of token leaks or insecure sessions.
 
----
 
 ## b. Performance
 
@@ -35,7 +34,6 @@ On the frontend, **React Native/Expo** uses lazy loading and optimized builds so
 **Benchmark Target:**  
 The platform should handle around **100 users at the same time**, with API response times under **500 ms** during tests.
 
----
 
 ## c. Deployment Plan
 
@@ -70,7 +68,6 @@ This ensures code consistency, better readability, and shared understanding.
 Once approved, the PR is merged into the `main` branch.  
 **GitHub Actions** runs one last test suite to confirm that the main build still passes.
 
----
 
 ## Release Plans**
 
