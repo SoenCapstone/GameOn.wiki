@@ -53,7 +53,7 @@ Collectively, these components enable a maintainable, performant, and secure arc
 
 ---
 
-## References
+## Reference
 
 - [Spring Boot Documentation](https://docs.spring.io/spring-boot/docs/current/reference/html/)  
 - [Spring Cloud Config](https://docs.spring.io/spring-cloud-config/docs/current/reference/html/)  
