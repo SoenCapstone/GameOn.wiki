@@ -38,13 +38,14 @@ I explored **Glass UI effects** using **Expo Swift UI** to enhance the app’s v
 During the development of the **GameOn** project, I had to learn and strengthen several technical skills to effectively contribute to both frontend and backend integration tasks.
 
 ### Role Manager (RBAC System)  
-I learned how to design and document a **Role-Based Access Control (RBAC)** system that manages user permissions and access levels across the platform. This involved mapping relationships between users, roles, and permissions to ensure security and flexibility within the app.
+I learned how to design and explain a **Role-Based Access Control (RBAC)** system that controls what each user can do in the app. I mapped out how users, roles, and permissions connect to make sure everything stays secure and flexible.
 
 ### Feature Flags (Frontend)  
-I learned how to implement a **frontend feature flag system** using React Context to allow developers to toggle features dynamically during development. This experience helped me understand conditional rendering, environment-based configuration, and future scalability for backend-managed flags.
+I learned how to build a **frontend feature flag system** using React Context. This allows developers to turn features on or off during testing. It helped me understand how to show or hide features depending on settings and how to make the system ready for future updates.
 
 ### GitHub Actions & CodeQL  
-I explored how to create and configure **GitHub Actions workflows** to automate CI/CD pipelines. I also learned how to integrate **CodeQL** analysis for automatic vulnerability detection and static code analysis, improving the overall security posture of the project.
+I learned how to set up **GitHub Actions** to automate project tasks like testing and building. I also added **CodeQL** scans to check the code for possible security issues, which made the project safer and easier to maintain.
+
 
 ### UML Design & Wiki Documentation  
 I learned how to create **UML diagrams** to represent the architecture and logic of the **Role Manager** system. Additionally, I contributed to the **Wiki documentation**, ensuring the technical details, feature descriptions, and diagrams were clearly presented and up to date.
