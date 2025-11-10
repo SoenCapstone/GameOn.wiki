@@ -1,6 +1,3 @@
-# Rollout Strategy
-
----
 
 ## a. Security
 
@@ -75,7 +72,7 @@ Once approved, the PR is merged into the `main` branch.
 
 ---
 
-## **Release Plans**
+## Release Plans**
 
 Each release stage serves a specific purpose and helps validate the system step by step before the final rollout:
 
