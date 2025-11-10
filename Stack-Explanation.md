@@ -35,3 +35,21 @@ Authentication is managed through Clerk, an identity-as-a-service solution. Cler
 ***
 
 Overall, this stack was selected for its developer efficiency, scalability, maintainability, and modern ecosystem support. It also provides a strong foundation for future cloud deployment and microservice expansion.
+
+***
+
+## Reference
+
+[Spring Boot Documentation](https://docs.spring.io/spring-boot/docs/current/reference/html/)
+
+[Spring Cloud Overview](https://spring.io/projects/spring-cloud)
+
+[React Native Docs](https://reactnative.dev/docs/getting-started)
+
+[Expo Documentation](https://docs.expo.dev/)
+
+[PostgreSQL Official Docs](https://www.postgresql.org/docs/)
+
+[Clerk Developer Docs](https://clerk.com/docs)
+
+[Spring Security OAuth2 Guide](https://docs.spring.io/spring-security/reference/servlet/oauth2/index.html)
