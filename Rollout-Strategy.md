@@ -69,7 +69,7 @@ Once approved, the PR is merged into the `main` branch.
 **GitHub Actions** runs one last test suite to confirm that the main build still passes.
 
 
-## Release Plans**
+## Release Plans
 
 Each release stage serves a specific purpose and helps validate the system step by step before the final rollout:
 
@@ -93,25 +93,24 @@ Feedback from this phase helps improve stability, polish the UI, and optimize pe
 The final version of GameOn, incorporating all feedback and final fixes.  
 This build is used for presentation, grading, and public demonstration as the stable, production-ready release.
 
----
 
-### **Monitoring After Release**
+
+### Monitoring After Release
 
 After merging to main, logs and test results are monitored through **GitHub Actions** and **Docker Compose logs**.  
 The team verifies that all services run correctly after each release and ensures that no errors occur during execution.
 
----
 
-### **Rollback Plan**
+
+### Rollback Plan
 
 If a deployment introduces a problem or fails tests:
 - The branch is reverted to the previous working commit using Git history.  
 - The issue is fixed in a new branch and resubmitted through a PR.  
 - The main branch stays stable since all merges must pass testing and review before deployment.
 
----
 
-### **Deployment and Release Diagram**
+### Deployment and Release Diagram
 
 
 <img width="762" height="1574" alt="image" src="https://github.com/user-attachments/assets/cdca6f7a-77c2-4538-9bfb-3bd99b8c51e8" />
