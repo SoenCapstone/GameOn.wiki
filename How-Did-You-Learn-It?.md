@@ -114,3 +114,41 @@ I improved my design and UX skills by using **Figma Community templates** and le
 This taught me how design thinking is important to development. Paying attention to spacing, color, and flow improved my understanding of how user experience directly impacts engagement and accessibility.
 
 ---
+
+---
+
+# Zachariya Javeri 
+**GitHub:** [zachariyaJaveri](https://github.com/zachariyaJaveri)  
+**Student ID:** 40130266
+
+## How I learned what I needed  
+
+### Feature Flags (Backend)  
+I researched into Java documentation to understand how to define [annotations](https://docs.oracle.com/javase/tutorial/java/annotations/declaring.html) and [abstract classes](https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html). Using these concepts, I designed the feature flag system.
+
+**Reflections:**
+My goal was to create a system where it would be easy to define new feature flag sets and new feature flags. Abstract classes and annotations are a great combo for this. I use the abstract class to do the work of saving and loading the feature flags I've defined, using the annotations that I created. It also provides a default implementation for people to use. You can also override these methods if you want to manage the data yourself.
+
+### GitHub Actions
+I used a variety of articles and documentation to find the information that I needed such as the [GitHub documentation](https://docs.github.com/en/actions/get-started/understand-github-actions). Since the work I did was for the backend, I also learned about the [Maven](https://docs.github.com/en/actions/tutorials/build-and-test-code/java-with-maven) commands and how to use them in the workflow.
+
+**Reflections:**
+Github pipelines are somewhat difficult to work with. Compiling one project doesn't guarantee that the generated files are available for use in other projects. I made a common module for the project that is used for feature flags and configuring the pipeline with that dependency in mind was an extra step of difficulty.
+
+### Github Projects
+I explored the settings and various options that were available on the project, creating several fields and then updating all the issues with the fields needed.
+
+**Reflections:**
+On one hand, there are a lot of options for custom fields and labels or iteration markers and so forth. On the other hand, I find that there is a lack of capability on the automated workflow side. It would be nice for GitHub to offer an option to close an issue when a pull request linked to it is closed. Overall, it's a good software for organization and allows us to use a variety of views to plan/keep track of the project.
+
+### SpringBoot
+I used the [Spring Boot official documentation](https://docs.spring.io/spring-boot/index.html) to understand the overall architecture of the system. In addition, I researched into their Java APIs and developed an understanding of how Spring manages lifetimes of objects and how these objects are stored as Beans/Components.
+
+**Reflections:**
+Delegating the lifetime of an object to Spring was interesting to learn. It was also interesting to research into various ways to inject dependencies in a file and potential risks. As such, the standard seems to be Constructor injection that is also done by SpringBoot on launch.
+
+### Maven
+I researched into [Maven CLI commands](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) for use in the pipeline. These command line tools are what is used to develop and package the backend of our project.
+
+**Reflections:**
+The commands themselves are not that complicated, but using them in a continuous integration context adds a layer of complexity to it. A local version of a command does not always translate to a proper CI command.
