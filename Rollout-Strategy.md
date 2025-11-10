@@ -25,7 +25,7 @@ The API Gateway now verifies every request, and Clerk handles authentication end
 
 ## b. Performance
 
-The goal is to make sure GameOn runs smoothly and quickly for all users.
+The goal is to make sure GameOn runs smoothly for all users.
 
 The app uses **Docker Compose** to run all microservices in a stable and consistent way across different setups.  
 **JMeter** is used to test how the system performs with many users at once.  
