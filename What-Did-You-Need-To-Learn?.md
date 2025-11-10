@@ -138,7 +138,7 @@ To complete the internal sports structure, I learned how to design and create Po
 
 I had to learn new libraries for frontend development, and how to interact with backend services and databases to connect frontend to backend.
 
-### Glass UI with Expo Swift  
+### Glass UI and Expo Swift UI  
 I experimented with **Glass UI effects** and **Expo Swift UI** to follow the desigen we had planned for the app.
 
 ### Frontend-Backend Integration  
