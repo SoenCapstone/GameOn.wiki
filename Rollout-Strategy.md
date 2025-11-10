@@ -101,14 +101,4 @@ If a deployment introduces a problem or fails tests:
 
 ### **Deployment and Release Diagram**
 
-```mermaid
-graph TD
-    A[Feature Branch] --> B[Pull Request]
-    B --> C[GitHub Actions: Automated Tests]
-    C --> D[Code Review & Approval]
-    D --> E[Merge to Main]
-    E --> F[Alpha Release]
-    F --> G[Beta Release]
-    G --> H[Full Release]
-    H --> I[Monitoring & Verification]
-    I --> J[Rollback if Needed]
+<img width="762" height="1574" alt="image" src="https://github.com/user-attachments/assets/cdca6f7a-77c2-4538-9bfb-3bd99b8c51e8" />
