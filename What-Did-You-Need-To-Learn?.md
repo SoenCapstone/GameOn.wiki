@@ -46,7 +46,6 @@ I learned how to build a **frontend feature flag system** using React Context. T
 ### GitHub Actions & CodeQL  
 I learned how to set up **GitHub Actions** to automate project tasks like testing and building. I also added **CodeQL** scans to check the code for possible security issues, which made the project safer and easier to maintain.
 
-
 ### UML Design & Wiki Documentation  
 I learned how to create **UML diagrams** to represent the architecture and logic of the **Role Manager** system. Additionally, I contributed to the **Wiki documentation**, ensuring the technical details, feature descriptions, and diagrams were clearly presented and up to date.
 
@@ -106,3 +105,25 @@ I learned how SpringBoot projects work, including how the application is started
 
 ### Maven
 I learned how Maven projects are managed and work. I learned how Maven handles dependencies and packages the application.
+
+# Maria Balanjian  
+**GitHub:** [Mariapalan](https://github.com/Mariapalan)  
+**Student ID:** 40227451
+
+## What I Needed to Learn  
+For our capstone project GameOn, I had to learn several technical skills to complete devops/design tasks.
+
+### Dockerization
+I learned how Docker works with Spring Boot microservices by researching and reading multiple articles, which helped me understand how to properly containerize each service in our backend. 
+
+### GitHub Actions & CI/CD Pipelines
+Part of dockerization, I learned how to use Github actions to be able to push images to Github Container Registry on every merge.
+
+### UX Design Concepts
+Based on design reviews, I had to learn how to use figma, to be able to participate in design decisions and approvals.
+
+### System Design & Role Manager Research
+I learned how to design and explain a Role-Based Access Control (RBAC) system. I assisted by helping map out the relationships between users, roles, and permissions to ensure the system stayed secure and flexible.
+  
+### Database Tables & Internal Sports Structure
+To complete the internal sports structure, I learned how to design and create PostgreSQL tables and populate them with accurate data. Ensuring our database contains all sports and their corresponding team sizes.
