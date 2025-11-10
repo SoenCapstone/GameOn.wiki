@@ -61,3 +61,28 @@ I learned about **Glass UI effects** by watching tutorials and reading the **Exp
 
 **Reflection:**  
 This experience allowed me to combine technical implementation with creativity. It showed me how front-end aesthetics can elevate user perception and make an app feel more polished.
+
+# Lara Louka  
+**GitHub:** [LaraLouka](https://github.com/LaraLouka)  
+**Student ID:** 4027840
+
+## What I Needed to Learn  
+
+During the development of the **GameOn** project, I had to learn and strengthen several technical skills to effectively contribute to both frontend and backend integration tasks.
+
+### Role Manager (RBAC System)  
+I learned how to design and document a **Role-Based Access Control (RBAC)** system that manages user permissions and access levels across the platform. This involved mapping relationships between users, roles, and permissions to ensure security and flexibility within the app.
+
+### Feature Flags (Frontend)  
+I learned how to implement a **frontend feature flag system** using React Context to allow developers to toggle features dynamically during development. This experience helped me understand conditional rendering, environment-based configuration, and future scalability for backend-managed flags.
+
+### GitHub Actions & CodeQL  
+I explored how to create and configure **GitHub Actions workflows** to automate CI/CD pipelines. I also learned how to integrate **CodeQL** analysis for automatic vulnerability detection and static code analysis, improving the overall security posture of the project.
+
+### UML Design & Wiki Documentation  
+I learned how to create **UML diagrams** to represent the architecture and logic of the **Role Manager** system. Additionally, I contributed to the **Wiki documentation**, ensuring the technical details, feature descriptions, and diagrams were clearly presented and up to date.
+
+### Figma Mockups & UX Review  
+I contributed to **Figma mockups** and **UX reviews** for pages such as **League Creation**, **Roles & Permissions**, and **Security Settings**. This process helped me understand how visual design and user experience tie into technical implementation.
+
+---
