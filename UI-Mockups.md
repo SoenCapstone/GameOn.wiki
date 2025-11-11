@@ -207,7 +207,7 @@ Team Management Screens
 5. Team Overview: Displays summary statistics such as minutes played, assists, and goals. Offers a snapshot of team and player performance over time.  
 6. Games Page: Lists all upcoming and past matches with opponent logos, times, and results. Split into “Participating” and “History” sections for easier navigation through the team’s schedule.  
 
-<img width="1200" height="1000" alt="image" src="https://github.com/user-attachments/assets/521db88c-ad5f-4627-bcec-cfbe6b8c1139" />
+<img width="900" height="800" alt="image" src="https://github.com/user-attachments/assets/521db88c-ad5f-4627-bcec-cfbe6b8c1139" />
 
 ---
 
