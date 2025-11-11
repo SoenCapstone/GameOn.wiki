@@ -115,6 +115,64 @@ This taught me how design thinking is important to development. Paying attention
 
 ---
 
+# Danny Mousa  
+**GitHub:** [F4KER-X](https://github.com/F4KER-X)  
+**Student ID:** 40226912
+
+## How I Learned It  
+
+To acquire the technical knowledge and backend development skills required for my contributions to the GameOn project, I relied on a combination of official documentation, YouTube tutorials, team collaboration, and hands-on experimentation.
+
+---
+
+### Spring Boot and Microservice Development 
+I learned Spring Boot through the official documentation at https://spring.io/projects/spring-boot and several YouTube tutorials that explained REST API design and the MVC structure. I also studied existing code examples shared by teammates to understand how controllers, services, and repositories interact in a layered architecture.
+
+**Reflection:**  
+Working with Spring Boot helped me grasp how backend logic powers frontend functionality. I learned how to structure code for scalability and maintainability while improving my ability to debug integration issues.
+
+---
+
+### Service Discovery and Configuration Management  
+To understand how microservices communicate, I explored the Spring Cloud Netflix Eureka and Spring Cloud Config documentation. I followed online guides and GitHub examples to set up service registration and centralized configuration for the project.
+
+**Reflection:**  
+This experience showed me the importance of having a robust service discovery mechanism and centralized configuration, especially when dealing with multiple interconnected services.
+
+---
+
+### React Hooks & Optimization  
+I studied the **official React documentation** at [https://react.dev/reference/react](https://react.dev/reference/react) and observed how **useMemo** and **useContext** were applied in our authentication components. I also searched online for examples to understand their real-world use.  
+
+**Reflection:**  
+By experimenting and debugging, I understood not just how these hooks work, but also when to use them effectively to improve performance and code readability.
+
+---
+
+### API Gateway Integration 
+I studied the Spring Cloud Gateway documentation and watched tutorials that explained routing, filters, and load balancing. I also learned by collaborating with teammates to integrate authentication and route requests between services.
+
+**Reflection:**  
+Through this process, I realized how crucial the gateway is for managing traffic flow and security in a distributed system. It also improved my understanding of how frontend requests reach backend services through a unified entry point.
+
+---
+
+### Containerization and Environment Setup
+I learned Docker through hands-on experimentation, following the official documentation at https://docs.docker.com and YouTube tutorials. I practiced building images, writing Dockerfiles, and configuring Docker Compose to run multiple containers simultaneously for PostgreSQL and Keycloak.
+
+**Reflection:**  
+Working with Docker taught me how to create isolated and reproducible environments. It also improved my understanding of DevOps workflows and how containerization simplifies collaboration across different systems.
+
+---
+
+### Authentication with Keycloak
+I learned to configure and manage Keycloak by following its documentation at https://www.keycloak.org/documentation and experimenting with local setups. I created realms, clients, and roles to simulate real authentication scenarios before the team transitioned to Clerk.
+
+**Reflection:**  
+Even though we eventually moved away from Keycloak, this experience deepened my understanding of authentication flows, token management, and secure API access, which are essential for any large-scale application.
+
+---
+
 # Zachariya Javeri 
 **GitHub:** [zachariyaJaveri](https://github.com/zachariyaJaveri)  
 **Student ID:** 40130266
