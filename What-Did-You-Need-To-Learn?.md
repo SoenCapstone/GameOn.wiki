@@ -139,7 +139,7 @@ To complete the internal sports structure, I learned how to design and create Po
 I had to learn new libraries for frontend development, and how to interact with backend services and databases to connect frontend to backend.
 
 ### Liquid Glass Effect and Expo Swift UI  
-I experimented with **Glass UI effects** and **Expo Swift UI** to follow the desigen we had planned for the app.
+I experimented with **Glass UI effects** and **Expo Swift UI** to follow the design we had planned for the app.
 
 ### Frontend-Backend Integration  
 I learned the basics of how the backend interacts with the frontend through APIs so that I could have the frontend communicate with the backend correctly.
@@ -148,3 +148,16 @@ I learned the basics of how the backend interacts with the frontend through APIs
 I learned how to use **TanStack Query** and **Axios** to efficiently fetch data from the backend.
 
 ---
+
+# Samuel Collette
+**GitHub:** [Vaqint](https://github.com/Vaqint)  
+**Student ID:** 40175048  
+
+## What I Needed to Learn  
+During this phase of development, I learned how to build mobile applications using React Native (Expo). Working with React Native helped me understand how mobile development differs from traditional web-based React. Unlike React, which runs in the browser and relies on HTML and CSS, React Native uses native mobile components and styling with JavaScript-based layouts, requiring attention to platform-specific behavior and navigation.
+
+### Frontend-Backend Integration 
+Learned how to integrate authentication with Clerk. I gained a deeper understanding of how React Native bridges JavaScript with native mobile APIs, how mobile navigation and UI differ from the web, and how authentication services like Clerk can streamline user management in cross-platform applications.
+
+### Industry standards
+I also learned about industry best practices in structuring React Native projects — specifically, how to separate style sheets and components from the main file to maintain cleaner, more modular, and reusable code. This separation improves readability, and makes debugging easier.
