@@ -2,8 +2,6 @@
 **GitHub:** [AsimRahman88](https://github.com/AsimRahman88)  
 **Student ID:** 40207553  
 
-## What I Needed to Learn  
-
 During the development of the **GameOn** project, I had to learn and strengthen several technical skills in order to contribute effectively to the front-end and integration tasks.
 
 ### Figma Mockups  
@@ -33,8 +31,6 @@ I explored **Glass UI effects** using **Expo Swift UI** to enhance the app’s v
 **GitHub:** [laraxl](https://github.com/laraxl)  
 **Student ID:** 4027840
 
-## What I Needed to Learn  
-
 During the development of the **GameOn** project, I had to learn and strengthen several technical skills to effectively contribute to both frontend and backend integration tasks.
 
 ### Role Manager (RBAC System)  
@@ -57,8 +53,6 @@ I contributed to **Figma mockups** and **UX reviews** for pages such as **League
 # Danny Mousa 
 **GitHub:** [F4KER-X](https://github.com/F4KER-X)  
 **Student ID:** 40226912
-
-## What I Needed to Learn  
 
 During the backend development of the GameOn project, I needed to acquire several new technical skills and deepen my understanding of backend development concepts to effectively contribute to the system’s core services and infrastructure.
 
@@ -89,8 +83,6 @@ I explored Keycloak for identity and access management, learning how to configur
 **GitHub:** [zachariyaJaveri](https://github.com/zachariyaJaveri)  
 **Student ID:** 40130266
 
-## What I Needed to Learn  
-
 ### Feature Flags (Backend)  
 I learned how to design a **feature flag** system to use in the backend systems. I learned how to create and use annotations in Java.
 
@@ -110,7 +102,6 @@ I learned how Maven projects are managed and work. I learned how Maven handles d
 **GitHub:** [Mariapalan](https://github.com/Mariapalan)  
 **Student ID:** 40227451
 
-## What I Needed to Learn  
 For our capstone project GameOn, I had to learn several technical skills to complete devops/design tasks.
 
 ### Dockerization
@@ -134,8 +125,6 @@ To complete the internal sports structure, I learned how to design and create Po
 **GitHub:** [RenalWasouf](https://github.com/RenalWasouf)  
 **Student ID:** 40190708  
 
-## What I Needed to Learn  
-
 I had to learn new libraries for frontend development, and how to interact with backend services and databases to connect frontend to backend.
 
 ### Liquid Glass Effect and Expo Swift UI  
@@ -153,7 +142,6 @@ I learned how to use **TanStack Query** and **Axios** to efficiently fetch data 
 **GitHub:** [Vaqint](https://github.com/Vaqint)  
 **Student ID:** 40175048  
 
-## What I Needed to Learn  
 During this phase of development, I learned how to build mobile applications using React Native (Expo). Working with React Native helped me understand how mobile development differs from traditional web-based React. Unlike React, which runs in the browser and relies on HTML and CSS, React Native uses native mobile components and styling with JavaScript-based layouts, requiring attention to platform-specific behavior and navigation.
 
 ### Frontend-Backend Integration 
@@ -163,11 +151,11 @@ Learned how to integrate authentication with Clerk. I gained a deeper understand
 I also learned about industry best practices in structuring React Native projects — specifically, how to separate style sheets and components from the main file to maintain cleaner, more modular, and reusable code. This separation improves readability, and makes debugging easier.
 
 ---
+
 # Gianluca Girardi  
 **GitHub:** [GianlucaGirardi](https://github.com/GianlucaGirardi)  
 **Student ID:** 40228370  
 
-## What I Needed to Learn  
 For the first release of our capstone project, I had to learn the following:
 
 ### Clerk - Authentication and User Management
@@ -176,3 +164,15 @@ I learned how to integrate Clerk for secure authentication and user management, 
 ### Microservice architecture
 I learned how to create a scalable backend using microservices, enabling modular development and clear service boundaries. I learned how to centralize configuration with a Config Server, enable service registration and discovery through Eureka, simplify inter-service communication using OpenFeign and route external traffic via an API Gateway containing a security configuration.
 
+---
+
+# Karim El Assaad
+**GitHub:** [Kayram2710](https://github.com/Kayram2710)  
+**Student ID:** 40127808
+
+Throughouth the whole project, there was a alot I needed to learn, from project management and working with gitHub projects to specific stacks and frameworks I had not worked with before
+
+### Github Projects
+In order to organize the project, I had to learn how to navigate the github environment designed for project managements. As before I had only used Jira.
+
+### Figma 
