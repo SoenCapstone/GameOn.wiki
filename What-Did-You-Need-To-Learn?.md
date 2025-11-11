@@ -216,3 +216,30 @@ I had to learn how to work with the expo stack for front end its development wor
 I had to learn React Native for frontend development, focusing on component structure, navigation, styling, and layout management within a mobile context.
 
 ---
+
+# Mohamed Mohamed
+**GitHub:** [mavmoud](https://github.com/mavmoud)  
+**Student ID:** 40163777
+
+Throughout the **GameOn** project, I had to learn a broad range of technical and design-oriented skills that allowed me to effectively contribute to both the **frontend development** and **user experience design** of the application. My work focused mainly on establishing the UI layout, developing page components, and collaborating on design elements that improved usability and visual consistency across the app.
+
+### Frontend UI Layout and Page Development
+I needed to learn how to structure and implement user interfaces within **React Native (Expo)**. This included creating reusable components like headers, background gradients, and card layouts, as well as understanding how to apply proper navigation and layout management within a mobile context. I also had to familiarize myself with **React Native’s component-based structure** and how it differs from standard web development in React.  
+
+I specifically learned how to build pages such as the **Welcome**, **Login/Signup**, **Home**, and **Spaces** pages, ensuring that each followed the overall design direction and worked well with one another. I also explored styling patterns that would make our UI flexible and easily adjustable across different screen sizes.
+
+### Collaboration and UX Design
+Another area I needed to develop was **UX design collaboration**. Working closely with teammates who handled mockups and visual guidelines, I learned how to interpret design documents and convert them into functioning mobile interfaces. This involved understanding fundamentals of **design consistency**, **user flows**, and **component reusability**.  
+
+I also participated in creating the **style guide** and reviewed how to maintain a coherent appearance across multiple screens while adhering to accessibility and usability principles. Learning how to balance design vision with technical feasibility was a major part of this process.
+
+### Component Integration and Reusability
+As part of the **Browse page** implementation, I needed to understand how to compose and reuse components like cards and information displays efficiently. Working on this required a deeper understanding of **component prop management**, **state handling**, and **data binding** to ensure smooth communication between components.  
+
+Additionally, I needed to understand how to collaborate closely with other developers and manage merge conflicts, ensuring that UI changes didn’t break the app’s structure or user flows.  
+
+### Cross-discipline Collaboration
+Beyond programming, I had to learn more about working in sync with designers and backend developers. Many of our features, such as the login and browsing experience, required coordination to ensure data fetched from backend services displayed correctly in the frontend. This taught me how critical **communication and workflow integration** are in large, distributed systems.
+
+---
+
