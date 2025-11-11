@@ -12,4 +12,4 @@ During this iteration, we completed a sign-up/login page as well as some of the 
 
 ## d. Iteration 4
 
-In this iteration, we completed our wiki pages, reworked the backend and completed tasks carried over from past iterations. The main issue tackled in this iteration was the migration of the auth flow from Keycloak to Clerk. After that, a request interceptor was added to make writing post and get requests simpler. The rest of the iteration was spent on updating old components and filling out the documentation.
+This iteration focused on finishing the last parts of our documentation, adding new security features, and completing the authentication update. Our main goal was to get everything ready for Release 1, making sure both the front-end and back-end worked well together and that they were well documented. Most of the planned tasks were completed on time. A few wiki pages were finished early, while some small presentation updates were moved to the next release for improvements.
