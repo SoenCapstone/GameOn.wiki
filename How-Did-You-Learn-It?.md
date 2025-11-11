@@ -206,7 +206,7 @@ In addition, I learned about industry standards for organizing code — specific
 
 ## How I Learned It  
 
-To be able to add contributions to the **GameOn** project, I had the help of my peers, youtube, documentation and research.
+I was able to contribute to the GameOn project by learning through my peers, YouTube tutorials, official documentation, and independent research.
 
 ---
 
