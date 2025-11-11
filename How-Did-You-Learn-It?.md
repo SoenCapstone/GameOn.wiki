@@ -199,3 +199,53 @@ Since I hadn’t used Clerk before, I relied heavily on guidance from my peers w
 
 ### Industry standards
 In addition, I learned about industry standards for organizing code — specifically, separating styles and components from the main logic files. I gained a deeper understanding of these concepts with help from my team members, who shared insights from their own experience working in React projects.
+
+# Maria Balanjian
+**GitHub:** [Mariapalan](https://github.com/Mariapalan)  
+**Student ID:** 40227451  
+
+## How I Learned It  
+
+To be able to add contributions to the **GameOn** project, I had the help of my peers, youtube, documentation and research.
+
+---
+
+### Dockerization
+I learned how to containerize our Spring Boot services by reading the official [Docker](https://www.docker.com/blog/kickstart-your-spring-boot-application-development/) documentation and several online resources. I also watched YouTube tutorials that demonstrated how microservices run within a Docker Compose environment. I experimented with writing Dockerfiles and running multiple services together. 
+
+**Reflection:**  
+This process taught me that before building anything, we need to understand the whole picture and make sure the feature is actually useful.
+
+---
+
+### GitHub Actions & CI/CD Pipeline 
+I learned GitHub Actions by reading the official GitHub Docs, testing the workflow, and experimenting with different triggers. After many failures, I figured out how to automatically build Docker images and push them to GitHub Container Registry whenever changes were merged.
+
+**Reflection:**  
+This taught me how automation reduces extra unneeded effort and ensures consistent builds across the team. It also helped me understand how proper CI/CD improves productivity and prevents deployment issues.
+
+---
+
+### UX Design & Figma
+I learned how to use Figma by exploring online tutorials, and trying to design with Community templates. This helped me participate in design discussions and contribute to decisions about layout, spacing, and overall user flow.
+
+**Reflection:**  
+Learning Figma showed me how design is not easy and takes time to make consistent. It also helped me understand how small layout changes can significantly affect user experience.
+
+---
+
+### System Design & RBAC (Role Manager)
+I learned how to design a Role-Based Access Control (RBAC) system by reviewing sources online with similar templates. Morover I discussed with my teammate and tried to come up with a good design.
+
+**Reflection:**  
+This taught me that it is important to have a good system design before implementing any code. A strong design makes the code clearer, more concise, and easier to maintain.
+
+---
+
+### Database Tables & Internal Sports Structure
+I learned how to design and build the internal sports structure by previous PostgreSQL knowledge, but still followed a [tutorial](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.w3schools.com/postgresql/postgresql_create_table.php&ved=2ahUKEwj23dXY_OiQAxUOLFkFHeu1DykQFnoECCEQAQ&usg=AOvVaw3A3hRIVhJFK7eKas4Mif7r). I also looked at examples from other projects that created similar sports tables. 
+
+**Reflection:**  
+Working on this showed me how important it is to set up the database properly. If the data is organized the right way from the beginning, it makes future features much easier to build.
+
+---
