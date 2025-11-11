@@ -116,6 +116,11 @@
             <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-October-16,-2025-%E2%80%90-Progress-Review-Meeting">2025-10-16</a></li>
         </ul>
     </li>
+ <li><p> Iteration 4 </p>
+        <ul>
+            <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-November-6,-2025-%E2%80%90-Progress-Review-Meeting">2025-11-06</a></li>
+        </ul>
+    </li>
 </ul>
 
 <li><p> Disclaimers </p></li>
