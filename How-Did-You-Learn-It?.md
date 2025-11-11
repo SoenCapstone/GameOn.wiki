@@ -1,3 +1,52 @@
+
+# Johnny Aldeb
+
+**GitHub:** [Johnny-Aldeb](https://github.com/Johnny-Aldeb)                    
+**Student ID:** 40187248
+
+
+To develop the skills needed for my contributions to the GameOn project, I relied on official documentation, team collaboration, YouTube tutorials, and hands-on experimentation with both backend and frontend technologies.
+
+### Backend Architecture & API Gateway
+
+I learned how to configure and use Spring Cloud Gateway, Eureka, and Config Server by reading the official [Spring Cloud documentation](https://spring.io/projects/spring-cloud)
+ and following practical guides on microservice integration. I experimented with routing and authentication setups to understand how API requests move through distributed systems.
+
+**Reflection:**                                             
+This process taught me the importance of centralized configuration and how a properly designed gateway can make the system more reliable, scalable, and secure.
+
+### Docker & Local Environment Setup
+
+I learned Docker through the [official documentation](https://docs.docker.com/get-started/)
+ and online tutorials, creating custom Dockerfiles and Docker Compose configurations for our backend services. I practiced running multiple containers for the API Gateway, microservices, and PostgreSQL to simulate real deployment environments.
+
+**Reflection:**                                               
+Working with Docker helped me understand how isolated, consistent environments improve testing and debugging. It made local development faster and reduced environment-related issues.
+
+### Documentation & UML Diagrams
+
+I learned to create and refine UML diagrams using tools like draw.io and PlantUML by studying examples from software architecture resources and team references. I also reviewed best practices for writing clear technical documentation.
+
+**Reflection:**                                                      
+This experience taught me that good documentation makes complex systems easier to understand and maintain. It also helped improve team collaboration by aligning everyone on shared design principles.
+
+### Frontend Development with React Native
+
+I strengthened my understanding of React Native (Expo) by reading the [official documentation](https://docs.expo.dev/)
+ and reviewing existing code from teammates. I practiced using TanStack Query for API integration and explored Clerk documentation to connect frontend authentication with backend services.
+
+**Reflection:**                                                          
+Through trial and error, I learned how state management and data fetching differ in mobile environments. This made me more confident building features that rely on asynchronous data and authentication flows.
+
+### System Design & Testing
+
+I learned about system design and testing practices by studying architecture references, backend design patterns, and reading through our integration and unit test suites.
+
+**Reflection:**                                               
+This helped me see the bigger picture of how frontend and backend systems interact. I realized how important structured design and proper testing are for long-term maintainability and team scalability.
+
+---
+
 # Asim Rahman  
 **GitHub:** [AsimRahman88](https://github.com/AsimRahman88)  
 **Student ID:** 40207553  
