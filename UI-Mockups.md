@@ -198,6 +198,14 @@
 
 Associated persona: Jordan Lee (Team Player) & Carlos Johnson (Platform Admin)
 
+Team Management Screens  
+
+1. Teams Page: Shows all teams the user is part of, with quick access to create a new team or league. Acts as the main hub for managing and joining team spaces.  
+2. Create Team: Form to set team name, sport, scope (Casual, Managed, League Ready), and location. Allows uploading a team logo and setting visibility for public or private teams.  
+3. Team Board: Functions as the team’s communication feed where members can share updates, post results, or comment on matches. Displays user avatars, timestamps, and message previews.  
+4. Post Composer: Dedicated screen for creating new posts, tagging teammates, selecting game dates, and adding notes. Streamlined input area for quick in-app communication.  
+5. Team Overview: Displays summary statistics such as minutes played, assists, and goals. Offers a snapshot of team and player performance over time.  
+6. Games Page: Lists all upcoming and past matches with opponent logos, times, and results. Split into “Participating” and “History” sections for easier navigation through the team’s schedule.  
 
 <img width="1200" height="1000" alt="image" src="https://github.com/user-attachments/assets/521db88c-ad5f-4627-bcec-cfbe6b8c1139" />
 
