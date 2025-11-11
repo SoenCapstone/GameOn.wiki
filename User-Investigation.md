@@ -13,7 +13,7 @@ The survey mixed multiple-choice, 1–5 Likert scales, and a few open-ended ques
 
 ## a. Designing Experiments
 
-**Objectives**
+### **Objectives**
 
 When designing this survey, we focused on four aspects:
 
@@ -40,7 +40,7 @@ When designing this survey, we focused on four aspects:
    - Which statistics actually matter by sport  
    - What would convince them to use the app (or uninstall it)  
 
-**Survey structure**
+### **Survey structure**
 
 The form was split into five sections:  
 
@@ -78,22 +78,87 @@ The form was split into five sections:
 
 ## b. Conduct Experiments
 
-**Recruitment & sample**
+### **Recruitment & Sample**
 
 - **Participants finding:** convenience sampling, formed shared within our personal circles targetting team sports individual.  
 - **Total responses:** 12  
 - **Age distribution:**  
 <img width="600" height="371" alt="Count of Whats your age range_" src="https://github.com/user-attachments/assets/210b37ad-dd6e-4ed0-a76d-59006a70af7b" />
 
-**Sports engagement**
+- **App usefulness rating:**  
+<img width="600" height="371" alt="App Usefullness Rating" src="https://github.com/user-attachments/assets/2a90ca8d-c2d5-440b-b7c9-1ee3bdce0de7" />
+
+
+### **Sports engagement**
 
 - Everyone in the sample plays or has played team sports in some organized way, and mostly everyone keeps up with sports news:
 <img width="600" height="371" alt="Count of Do you play team sports_ And if you do what context best describes you" src="https://github.com/user-attachments/assets/2a5aa085-96ca-4730-a521-6a30f73a1b6d" />
 
 <img width="600" height="371" alt="Count of Do you actively follow sports news and events_" src="https://github.com/user-attachments/assets/c798b34d-9aea-4a06-baff-9ffd87273382" />
 
-This tells us the current sample leans toward **actively engaged fans/players**, which is exactly what we want our sample to look like.
+- This tells us the current sample leans toward **actively engaged fans/players**, which is exactly what we want our sample to look like.
+
+### **Feature Ranking**
+
+- This is the results for the average ranking each feature received:
+
+<img width="804" height="497" alt="Average vs  Feature" src="https://github.com/user-attachments/assets/4176e258-c9ed-4f84-af2a-62486305d3f8" />
+
+### **Feature Specifications**
+
+- Messaging Prefrences:
+
+<img width="600" height="371" alt="Count of When it comes to messaging what would be the most ideal experience" src="https://github.com/user-attachments/assets/d675614e-ee5f-4b6d-9fa1-f25c750a638c" />
+<img width="600" height="371" alt="Count of What would be the most important aspect that would ensure you would use the messaging feature_" src="https://github.com/user-attachments/assets/35c37d14-5f10-4c46-a040-906cc890629f" />
+
+- Requested stats per sports:
+
+| **FOOTBALL (SOCCER)** | **VOLLEYBALL** | **BASKETBALL** |
+|------------------------|----------------|----------------|
+| Goals | Kills | Points |
+| Assists | Blocks | Rebounds |
+| Expected Goals | Aces | Assists |
+| Chances Created | Errors | Blocks |
+| Passing Accuracy | Successful Serves | Steals |
+| Possession Percentage | Serve Receive Efficiency | Field Goal Percentage |
+| Turnovers | Digs | Free Throw Percentage |
+| One-on-One Wins | Sets | Field Goals Made and Attempted |
+| Discipline (Cards and Fouls) | Bumps | Turnovers |
+| Shot Types (Headers, Left or Right Foot, Bicycle Kicks, etc.) |  |  |
+
+- Counts of most important features in feed.
+
+<img width="600" height="371" alt="Mentions and % of respondents" src="https://github.com/user-attachments/assets/28739c44-61ca-4576-a077-39a30e3bdaa9" />
+
+### **Open Questions**
+
+- These are the outputs of the open questions
+
+| **What users hope most out of a Sports Manager app** | **What would turn them off the most** |
+|------------------------------------------------------|--------------------------------------|
+| Replacement and scheduling management | Paywalls behind essential features |
+| Detailed and insightful team and player statistics | Nothing specific (generally satisfied) |
+| Ability to find and join casual games | Poor performance or lag |
+| Easier discovery of teams without prior contacts or video clips | Low user base or lack of active players |
+| Tools for casual users to organize matches or leagues | Turning into a generic sports news app |
+| Coach-verified player statistics (not user-editable) | Lack of community engagement or utility |
+| Simple scheduling with fast access and minimal clicks | Overly complicated navigation or too many pages |
 
 ## c. Result Analysis
+
+The average usefulness rating of the app concept was 3.9/*, showing that the app has a potential market.
+
+**Feature Importance:**  
+Messaging features , team/personal statis, and finding spaces to join ranked the highest with all scoring an average above 4, while following and updates features were rated least important. In the middle we could find the scheduling features and game finder. Showing us that overall the users are more attracted to the more social aspect this app could bring over the automation.
+
+**Messaging Behavior:**  
+Most participants prefered full flexibility to create their own group chats, and 58% also indicated that they wanted the messaging feature to implment UI responsiveness, expression options, and information sharing, to ensure usage, showing that most people might be turned off by a messaging component not on the level of alternatives
+
+**Update Feed:**  
+League standings (91.7%) and scores (83.3%) dominated user preferences. Only half of respondents valued player/admin posts, and highlights were mentioned once, showing the feed should focus on information, not social posts.
+
+**Statistical Interests:**  
+Football players focused on goals, assists, and advanced analytics (xG, passing accuracy). Volleyball players listed execution-based stats like kills and serves, while basketball respondents preferred traditional box scores. Across all sports, tracking progress and performance accuracy were key desires.
+
 
 ## d. Interpretation
