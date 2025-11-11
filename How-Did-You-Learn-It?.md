@@ -241,3 +241,33 @@ I learned how to design and build the internal sports structure by previous Post
 Working on this showed me how important it is to set up the database properly. If the data is organized the right way from the beginning, it makes future features much easier to build.
 
 ---
+
+# Karim El Assaad
+**GitHub:** [Kayram2710](https://github.com/Kayram2710)  
+**Student ID:** 40127808
+
+### GitHub Projects  
+I learned GitHub Projects through trial and error, exploring boards, issues, and milestones, and looking up documentation when needed.  
+
+**Reflection:**  
+It showed me how proper task organization improves teamwork and overall progress tracking.  
+
+### Figma iOS Mockups  
+I learned to use Figma by watching short tutorials and experimenting with community templates to better understand layouts and component creation, I also looked at the official apple docs.  
+
+**Reflection:**  
+It helped me understand figma as a software very in depthly and enabled me to truly understand how to make detailed mockups.  
+
+### Expo  
+I learned Expo by reading docs, testing examples, and asking teammates for help since some of them where familiar with it. I also used AI to learn basic workflow patterns by having it generate some snippets and general structure.  
+
+**Reflection:**  
+Understanding its structure made development smoother and easier to manage allowing me to also establish good practices for the rest of the team to follow as well.  
+
+### React Native  
+I learned React Native by reading documentation, testing small components, and using AI examples for layout and navigation ideas much like I did with Expo.  
+
+**Reflection:**  
+It strengthened my understanding of component design and mobile UI logic as well as how important it is to have a well defined file structure in this stack. 
+
+---
