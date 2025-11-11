@@ -1,3 +1,34 @@
+
+# Johnny Aldeb
+
+**GitHub:** [Johnny-Aldeb](https://github.com/Johnny-Aldeb)                    
+**Student ID:** 40187248
+
+During the development of the **GameOn** project, I strengthened my technical and architectural skills across both frontend and backend development to help improve the project’s structure, performance, and reliability.
+
+### Backend Architecture & API Gateway
+
+I learned how to work with **Spring Cloud Gateway**, **Eureka**, and **Config Server** to manage routing, authentication, and communication between multiple backend microservices. This helped me understand how large-scale systems maintain modularity and security.
+
+### Docker & Local Environment Setup
+
+I learned how to **containerize backend services** using Docker and set up **Docker Compose** for local development. This made it easier to run the full backend stack, including databases and microservices, in a consistent environment.
+
+### Documentation & UML Diagrams
+
+I learned how to create and maintain **UML architecture diagrams** and **Wiki documentation** for the project. I worked on keeping technical documentation clear and up to date, helping the team align on structure and design decisions.
+
+### Frontend Development with React Native
+
+I improved my knowledge of **React Native (Expo)** and how to use **TanStack Query** for efficient data fetching. I also learned how to integrate **Clerk authentication** and apply design consistency across multiple screens.
+
+### System Design & Testing
+
+I gained a deeper understanding of how to design and test **microservice-based architectures**, ensuring that the backend and frontend communicate correctly through well-defined APIs.
+
+---
+
+
 # Asim Rahman  
 **GitHub:** [AsimRahman88](https://github.com/AsimRahman88)  
 **Student ID:** 40207553  
