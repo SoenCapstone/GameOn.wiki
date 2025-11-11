@@ -1,5 +1,11 @@
 ## a. Architecture Layer
 
+### System Block Diagram
+
+![Front-end and Back-end components](https://github.com/SoenCapstone/GameOn/blob/main/Documentation/Design/Architecture/overall_block_diagram.png)
+
+This diagram shows the various components for the front-end and back-end.
+
 ## b. UML Class Diagram
 
 # User Domain – Class Diagram
@@ -39,11 +45,12 @@ This diagram shows how the team service manages entities like **Team**, **Member
 
 ---
 
-
-
-
 ## c. Domain Diagrams
 
 ## d. Interaction/Sequence Diagrams
 
-(potentially)
+### General User Interaction Sequence
+
+![Generic interaction flow](https://github.com/SoenCapstone/GameOn/blob/main/Documentation/Design/Architecture/overall_interaction.png)
+
+This diagram shows the general sequence for a user's interaction with our app and how the request pipeline goes from the front-end to the back-end.
