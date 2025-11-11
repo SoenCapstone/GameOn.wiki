@@ -52,3 +52,10 @@ This diagram shows how the team service manages entities like **Team**, **Member
 ![Generic interaction flow](https://github.com/SoenCapstone/GameOn/blob/main/Documentation/Design/Architecture/overall_interaction.png)
 
 This diagram shows the general sequence for a user's interaction with our app and how the request pipeline goes from the front-end to the back-end.
+
+### Sign Up Sequence Diagarm 
+<img width="1238" height="900" alt="image" src="https://github.com/user-attachments/assets/ceae1b54-21c4-4fbe-aae5-4c971fa85b61" />
+
+### Sign In Sequence Diagram
+<img width="990" height="523" alt="image" src="https://github.com/user-attachments/assets/20f29da1-f55f-427b-9897-d3384f4c0864" />
+
