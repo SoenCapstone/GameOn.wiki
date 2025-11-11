@@ -2,11 +2,7 @@
 **GitHub:** [AsimRahman88](https://github.com/AsimRahman88)  
 **Student ID:** 40207553  
 
-## How I Learned It  
-
 To acquire the skills and technologies needed for my contributions to the **GameOn** project, I used a combination of tutorials, official documentation, teammate collaboration, and independent research.  
-
----
 
 ### Figma Mockups  
 I explored **Figma Community mockup libraries** and analyzed how designers structured their layouts and components. This helped me understand design consistency and how to align my mockups with the project’s visual identity.  
@@ -14,15 +10,11 @@ I explored **Figma Community mockup libraries** and analyzed how designers struc
 **Reflection:**  
 Through this process, I realized the importance of following design systems and maintaining UI consistency across screens. It also taught me how small layout details significantly impact user experience.
 
----
-
 ### React Native with Expo  
 I read the **official Expo documentation** at [https://docs.expo.dev](https://docs.expo.dev) and watched YouTube tutorials to understand how Expo simplifies React Native development. I also reviewed teammates’ code to learn how they structured screens and navigation.  
 
 **Reflection:**  
 This helped me gain confidence working in a mobile environment. I learned that reading existing project code is one of the best ways to grasp new frameworks quickly.
-
----
 
 ### React Hooks & Optimization  
 I studied the **official React documentation** at [https://react.dev/reference/react](https://react.dev/reference/react) and observed how **useMemo** and **useContext** were applied in our authentication components. I also searched online for examples to understand their real-world use.  
@@ -30,15 +22,11 @@ I studied the **official React documentation** at [https://react.dev/reference/r
 **Reflection:**  
 By experimenting and debugging, I understood not just how these hooks work, but also when to use them effectively to improve performance and code readability.
 
----
-
 ### Unit Testing with Jest  
 I learned Jest by reviewing my teammates’ test files and reading the **official documentation** at [https://jestjs.io/docs/getting-started](https://jestjs.io/docs/getting-started). I also watched online tutorials to understand how to mock sign-in and sign-up flows.  
 
 **Reflection:**  
 Initially, writing tests felt repetitive, but I came to appreciate how essential they are for preventing regressions. This experience taught me how to write cleaner, testable code.
-
----
 
 ### Spring Boot Fundamentals  
 I followed YouTube tutorials and read my teammates’ backend code to understand how REST APIs interact with the frontend. I also referred to the **official Spring Boot documentation** at [https://spring.io/projects/spring-boot](https://spring.io/projects/spring-boot).  
@@ -46,15 +34,11 @@ I followed YouTube tutorials and read my teammates’ backend code to understand
 **Reflection:**  
 Learning Spring Boot gave me a better appreciation for backend logic and how the frontend depends on well-structured APIs. It helped me communicate better with backend teammates and understand integration challenges.
 
----
-
 ### TanStack Query (useQuery & useMutation)  
 I learned TanStack Query through the **official documentation** at [https://tanstack.com/query/latest](https://tanstack.com/query/latest) and experimented with examples to understand how data fetching and caching work.  
 
 **Reflection:**  
 At first, I found asynchronous data handling confusing, but TanStack Query made the process clearer. It improved my understanding of how to manage API state efficiently in real-world applications.
-
----
 
 ### Glass UI with Expo Swift  
 I learned about **Glass UI effects** by watching tutorials and reading the **Expo Swift UI documentation** at [https://docs.expo.dev/swift/overview/](https://docs.expo.dev/guides/expo-ui-swift-ui/). I practiced by experimenting with blur and transparency to achieve a clean, modern look.  
@@ -68,20 +52,13 @@ This experience allowed me to combine technical implementation with creativity. 
 **GitHub:** [laraxl](https://github.com/laraxl)  
 **Student ID:** 40227840  
 
-## How I Learned It  
-
 To acquire the skills and knowledge required for my contributions to the **GameOn** project, I used a mix of official documentation, peer collaboration, and hands-on experimentation through GitHub workflows and frontend development.
-
----
 
 ### Role Manager (RBAC System)  
 I learned how to design and document the **Role-Based Access Control (RBAC)** system by looking at examples of permission-based systems and studying UML diagrams. I used tools like **PlantUML** and **draw.io** to show how roles and permissions connect and work together.
 
-
 **Reflection:**  
 This process helped me understand how to turn design ideas into real features. I learned that setting up user roles early in development helps avoid access issues and keeps the system more secure and organized.
-
----
 
 ### Feature Flags (Frontend)  
 I learned about feature flag systems by studying **React Context API** and reading documentation on **conditional rendering** and **state management**. I also analyzed how large-scale applications like LaunchDarkly handle dynamic feature toggling to inform our project’s frontend approach. [https://launchdarkly.com/core-services/releases/](https://launchdarkly.com/core-services/releases/)
@@ -89,23 +66,17 @@ I learned about feature flag systems by studying **React Context API** and readi
 **Reflection:**  
 Working on this feature taught me how modular design improves flexibility during development. I also learned how good it is to have a clean, maintainable code when introducing UI logic.
 
----
-
 ### GitHub Actions & CodeQL  
 I learned how to configure **GitHub Actions** by studying the **GitHub Docs** at [https://docs.github.com/actions](https://docs.github.com/actions) and experimenting with different workflow triggers. For **CodeQL**, I followed the **GitHub Security Lab documentation** and tested workflow configurations locally before committing them to the repository.
 
 **Reflection:**  
 This experience taught me how CI/CD automation enhances team productivity and security. Understanding CodeQL’s static analysis gave me insight into how large organizations maintain secure pipelines and prevent vulnerabilities early in the process.
 
----
-
 ### UML Design & Wiki Documentation  
 I improved my UML and documentation skills by referring to **UML diagram standards** and reviewing previous design examples within the team. I practiced translating technical logic into diagrams and detailed written explanations for the Wiki pages.
 
 **Reflection:**  
 Through this process, I learned that good documentation is as important as the code itself. Clear visuals and concise explanations made it easier for teammates to understand the system architecture and maintain consistency across modules.
-
----
 
 ### Figma Mockups & UX Review  
 I improved my design and UX skills by using **Figma Community templates** and learning how to keep designs consistent across different screens. I also worked with my teammates to make sure the design matched for pages like **Leagues**, **Roles**, and **Security Settings**.
@@ -119,11 +90,7 @@ This taught me how design thinking is important to development. Paying attention
 **GitHub:** [F4KER-X](https://github.com/F4KER-X)  
 **Student ID:** 40226912
 
-## How I Learned It  
-
 To acquire the technical knowledge and backend development skills required for my contributions to the GameOn project, I relied on a combination of official documentation, YouTube tutorials, team collaboration, and hands-on experimentation.
-
----
 
 ### Spring Boot and Microservice Development 
 I learned Spring Boot through the official documentation at https://spring.io/projects/spring-boot and several YouTube tutorials that explained REST API design and the MVC structure. I also studied existing code examples shared by teammates to understand how controllers, services, and repositories interact in a layered architecture.
@@ -131,15 +98,11 @@ I learned Spring Boot through the official documentation at https://spring.io/pr
 **Reflection:**  
 Working with Spring Boot helped me grasp how backend logic powers frontend functionality. I learned how to structure code for scalability and maintainability while improving my ability to debug integration issues.
 
----
-
 ### Service Discovery and Configuration Management  
 To understand how microservices communicate, I explored the Spring Cloud Netflix Eureka and Spring Cloud Config documentation. I followed online guides and GitHub examples to set up service registration and centralized configuration for the project.
 
 **Reflection:**  
 This experience showed me the importance of having a robust service discovery mechanism and centralized configuration, especially when dealing with multiple interconnected services.
-
----
 
 ### React Hooks & Optimization  
 I studied the **official React documentation** at [https://react.dev/reference/react](https://react.dev/reference/react) and observed how **useMemo** and **useContext** were applied in our authentication components. I also searched online for examples to understand their real-world use.  
@@ -147,23 +110,17 @@ I studied the **official React documentation** at [https://react.dev/reference/r
 **Reflection:**  
 By experimenting and debugging, I understood not just how these hooks work, but also when to use them effectively to improve performance and code readability.
 
----
-
 ### API Gateway Integration 
 I studied the Spring Cloud Gateway documentation and watched tutorials that explained routing, filters, and load balancing. I also learned by collaborating with teammates to integrate authentication and route requests between services.
 
 **Reflection:**  
 Through this process, I realized how crucial the gateway is for managing traffic flow and security in a distributed system. It also improved my understanding of how frontend requests reach backend services through a unified entry point.
 
----
-
 ### Containerization and Environment Setup
 I learned Docker through hands-on experimentation, following the official documentation at https://docs.docker.com and YouTube tutorials. I practiced building images, writing Dockerfiles, and configuring Docker Compose to run multiple containers simultaneously for PostgreSQL and Keycloak.
 
 **Reflection:**  
 Working with Docker taught me how to create isolated and reproducible environments. It also improved my understanding of DevOps workflows and how containerization simplifies collaboration across different systems.
-
----
 
 ### Authentication with Keycloak
 I learned to configure and manage Keycloak by following its documentation at https://www.keycloak.org/documentation and experimenting with local setups. I created realms, clients, and roles to simulate real authentication scenarios before the team transitioned to Clerk.
@@ -176,8 +133,6 @@ Even though we eventually moved away from Keycloak, this experience deepened my 
 # Zachariya Javeri 
 **GitHub:** [zachariyaJaveri](https://github.com/zachariyaJaveri)  
 **Student ID:** 40130266
-
-## How I learned what I needed  
 
 ### Feature Flags (Backend)  
 I researched into Java documentation to understand how to define [annotations](https://docs.oracle.com/javase/tutorial/java/annotations/declaring.html) and [abstract classes](https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html). Using these concepts, I designed the feature flag system.
@@ -215,11 +170,7 @@ The commands themselves are not that complicated, but using them in a continuous
 **GitHub:** [RenalWasouf](https://github.com/RenalWasouf)  
 **Student ID:** 40190708  
 
-## How I Learned It  
-
 The way I learned what I needed to learn was through a combination of online tutorials, official documentation, experimentation and simply asking my peers. 
-
----
 
 ### Liquid Glass Effect and Expo Swift UI  
 I read the **official Expo UI documentation**, watched online tutorials and experimented with the library to create a prototype of the search page. Later I ended up adopting **Liquid Glass Effect** and learning it the same way.  
@@ -227,15 +178,11 @@ I read the **official Expo UI documentation**, watched online tutorials and expe
 **Reflection:**  
 This gave me a deeper understanding of how these components work and interact with other components, allowing me to confidently work with the libraries and review code using them.
 
----
-
 ### Frontend-Backend Integration  
 I learned the basics of these interactions by experimenting and asking my peers for help.  
 
 **Reflection:**  
 This helped me understand the project on a deeper level and allowed me to complete my tasks as well as I can.
-
----
 
 ### TanStack Query & Axios 
 I learned TanStack Query and axios through the **official documentation** and experimentation to understand how to fetch data with them.  
@@ -243,13 +190,10 @@ I learned TanStack Query and axios through the **official documentation** and ex
 **Reflection:**  
 These libraries proved to make the process much simpler and learning them will be a great asset to me professionally.
 
----
-
 # Samuel Collette 
 **GitHub:** [Vaqint](https://github.com/Vaqint)  
 **Student ID:** 40175048
 
-## How I Learned It
 I gained this understanding primarily through reading the official React Native documentation and through a lot of trial and error while building the app. By experimenting with different components and testing how layouts behaved across different devices, I gradually became more comfortable with the mobile-oriented structure of React Native and how it interacts with native system features through libraries like expo-router. 
 
 ### Frontend-Backend Integration
@@ -258,15 +202,13 @@ Since I hadn’t used Clerk before, I relied heavily on guidance from my peers w
 ### Industry standards
 In addition, I learned about industry standards for organizing code — specifically, separating styles and components from the main logic files. I gained a deeper understanding of these concepts with help from my team members, who shared insights from their own experience working in React projects.
 
+---
+
 # Maria Balanjian
 **GitHub:** [Mariapalan](https://github.com/Mariapalan)  
 **Student ID:** 40227451  
 
-## How I Learned It  
-
 I was able to contribute to the GameOn project by learning through my peers, YouTube tutorials, official documentation, and independent research.
-
----
 
 ### Dockerization
 I learned how to containerize our Spring Boot services by reading the official [Docker](https://www.docker.com/blog/kickstart-your-spring-boot-application-development/) documentation and several online resources. I also watched YouTube tutorials that demonstrated how microservices run within a Docker Compose environment. I experimented with writing Dockerfiles and running multiple services together. 
@@ -274,15 +216,11 @@ I learned how to containerize our Spring Boot services by reading the official [
 **Reflection:**  
 This process taught me that before building anything, we need to understand the whole picture and make sure the feature is actually useful.
 
----
-
 ### GitHub Actions & CI/CD Pipeline 
 I learned GitHub Actions by reading the official GitHub Docs, testing the workflow, and experimenting with different triggers. After many failures, I figured out how to automatically build Docker images and push them to GitHub Container Registry whenever changes were merged.
 
 **Reflection:**  
 This taught me how automation reduces extra unneeded effort and ensures consistent builds across the team. It also helped me understand how proper CI/CD improves productivity and prevents deployment issues.
-
----
 
 ### UX Design & Figma
 I learned how to use Figma by exploring online tutorials, and trying to design with Community templates. This helped me participate in design discussions and contribute to decisions about layout, spacing, and overall user flow.
@@ -290,15 +228,11 @@ I learned how to use Figma by exploring online tutorials, and trying to design w
 **Reflection:**  
 Learning Figma showed me how design is not easy and takes time to make consistent. It also helped me understand how small layout changes can significantly affect user experience.
 
----
-
 ### System Design & RBAC (Role Manager)
 I learned how to design a Role-Based Access Control (RBAC) system by reviewing sources online with similar templates. Morover I discussed with my teammate and tried to come up with a good design.
 
 **Reflection:**  
 This taught me that it is important to have a good system design before implementing any code. A strong design makes the code clearer, more concise, and easier to maintain.
-
----
 
 ### Database Tables & Internal Sports Structure
 I learned how to design and build the internal sports structure by previous PostgreSQL knowledge, but still followed a [tutorial](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.w3schools.com/postgresql/postgresql_create_table.php&ved=2ahUKEwj23dXY_OiQAxUOLFkFHeu1DykQFnoECCEQAQ&usg=AOvVaw3A3hRIVhJFK7eKas4Mif7r). I also looked at examples from other projects that created similar sports tables. 
