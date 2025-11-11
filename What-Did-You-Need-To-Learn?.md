@@ -161,3 +161,6 @@ Learned how to integrate authentication with Clerk. I gained a deeper understand
 
 ### Industry standards
 I also learned about industry best practices in structuring React Native projects — specifically, how to separate style sheets and components from the main file to maintain cleaner, more modular, and reusable code. This separation improves readability, and makes debugging easier.
+
+---
+
