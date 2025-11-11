@@ -175,4 +175,13 @@ Throughouth the whole project, there was a alot I needed to learn, from project 
 ### Github Projects
 In order to organize the project, I had to learn how to navigate the github environment designed for project managements. As before I had only used Jira.
 
-### Figma 
+### Figma IOs Mockups
+Since we were using expo as a base for our stack, I had to learn how to implement the IOs based figma mockups. This wasnt a major challenge but it took a bit to get used too, as it required me developping a deeper understanding of how to use components and the software's deeper mechanics
+
+### Expo
+I had to learn how to work with the expo stack for front end its development workflow, including its CLI, project structure, build process, and integration with React Native, since I worked mostly on front end
+
+### React Native
+I had to learn React Native for frontend development, focusing on component structure, navigation, styling, and layout management within a mobile context.
+
+---
