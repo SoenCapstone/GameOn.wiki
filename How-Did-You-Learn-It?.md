@@ -320,3 +320,27 @@ I learned React Native by reading documentation, testing small components, and u
 It strengthened my understanding of component design and mobile UI logic as well as how important it is to have a well defined file structure in this stack. 
 
 ---
+
+# Mahmoud Mohamed  
+**GitHub:** [mavmoud](https://github.com/mavmoud)  
+**Student ID:** 40163777  
+
+I learned the needed skills through a combination of **hands-on experimentation**, **team collaboration**, **official documentation**, and **iterative design and testing**.
+
+### Hands-On Development and Experimentation
+Most of my frontend knowledge came from practical, hands-on development using **React Native (Expo)**. I experimented with layouts, components, and navigational structures, testing different UI configurations to see how they worked across devices. Building actual UI components like the **headers**, **background gradients**, and **card systems** helped me understand React Native’s styling and layout behavior.
+
+This practical experimentation also extended to configuring the **Browse Page**, where working alongside Renal taught me how to integrate styled elements cohesively within the framework. Building and refining these components through trial and error played a key role in deepening my technical understanding.
+
+### Collaboration and Peer Learning
+A major part of my learning came from **collaborating with teammates** like **Karim** and **Maria** on UX design and mockups, and **Renal** on implementing front-end components. I observed their workflows, discussed design and UI technicalities, and exchanged ideas on better ways to structure or optimize code. This collaborative learning environment allowed me to gain different perspectives and apply multiple problem-solving approaches effectively.
+
+### Reviewing Documentation and Design References
+To improve my technical comprehension, I regularly referred to the **React Native documentation** and **Expo official guides**. This helped me understand API usage, styling conventions, and component lifecycle management specific to mobile development.  
+
+I also studied **UI/UX design guidelines** and compared them to our Figma mockups to make sure that my implementations followed best design practices. This mix of documentation-driven learning and visual reference analysis allowed me to bridge the gap between technical implementation and aesthetic design.
+
+### Iterative Design and Testing
+I improved through **continuous iteration and testing**. After implementing UI elements, I often refined them based on team feedback—adjusting spacing, typography, and color combinations to create smoother transitions and better readability. This iterative approach boosted my understanding of how users interact with mobile interfaces and how small adjustments can drastically affect the user experience.
+
+---
