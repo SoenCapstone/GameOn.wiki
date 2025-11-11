@@ -243,6 +243,11 @@ League Management Screens
 
 Associated persona: Sarah Mendes (League Manager), Jordan Lee (Team Player), Amina Tremblay (Casual Browser) & Carlos Johnson (Platform Admin)
 
+Home and Search Page
+
+1- Home page has two sections: Updates (showing users specific updates) and Spectating (Showing updates from teams/leagues the user is spectating)
+
+2- Globe icon on the top right takes you to the Browse page, where the user can see all teams and leagues, and search through them.
 
 <img src="https://github.com/user-attachments/assets/71bb2dce-0cf1-40c2-b104-6d12bdbedbf4" />
 
@@ -250,9 +255,13 @@ Associated persona: Sarah Mendes (League Manager), Jordan Lee (Team Player), Ami
 
 **Welcome Page, Login & Create Account**
 
-
 Associated persona: Sarah Mendes (League Manager), Jordan Lee (Team Player), Amina Tremblay (Casual Browser) & Carlos Johnson (Platform Admin)
 
+1- The welcome page is an introductory to the app with a marquee showing the differenct versions of our logo and buttons to sign in and create accounts.
+
+2- A sign in page allow the user to write their email and password to sign into their account.
+
+3- A Sign up page allows the user to create an account by typing their info and setting a password, where they are then redirected to an email verification page.
 
 <img src="https://github.com/user-attachments/assets/69ab2a3c-8419-40d7-844e-2e4aadcab7fa" />
 
