@@ -162,3 +162,42 @@ Football players focused on goals, assists, and advanced analytics (xG, passing 
 
 
 ## d. Interpretation
+
+The survey data helps understand a clear picture of what early users value most: while automation of regular process is appreciated (scheduling, game finder, update feeds) the real meat is indeed in the social and competitive space the app can provide users in order to have a page for their sports career. Participants consistently responded better to usability and practicality features over more entertainment or novel features, prioritizing an app that acts as utility platform for active players.
+
+### Sample Analysis
+Our sample is primarely made up of young, active athletes who play in casual or semi-organized settings. A big chunk of our target demographic but definetly not enough of a variation to apply our findings on a broader scale. However what we can take away from this, is that a high level of polish will be required to win an audiance already so immersed in the digital space.
+
+### Core Objective
+The participants respond best to this app as a space for team coordination and personal tracking, a tool for communication, scheduling, and performance insight. With an average usefulness rating of 3.9 and no negative responses, the concept clearly resonates with the sample base, especially if executed well.
+
+### Feature Prioritization
+Based on the rankings and open responses:
+- **High priority:**  
+  - Viable Messaing
+  - Team and personal stats
+  - Automated scheduling and replacement management  
+  - Team/league joining features  
+
+- **Medium priority:**  
+  - Casual game finder  
+  - Feed of updates
+
+- **Low priority:**  
+  - “Follow” functionality for teams/leagues
+
+### Feature Design
+- **Messaging:** Must be as fluid and reliable as existing platforms, users might not use it if its laggy or cluttered. Giving group creation flexibility seems essential.
+- **Feed:** Should primarily display standings, scores, and schedules not social chatter like linkdin.  
+- **Statistics:** Each sport needs its own set of stats, a good start is looking at what participants mentioned.
+- **Accessibility:** Emphasize fast navigation and clear UI pathways, “Too many clicks” was cited as a top frustration.
+
+### Risks
+The highlighted risks derived from responses are:
+- Particiapnts strongly dislike essential features behind a paywall. 
+- The app must launch with enough users or teams to feel “alive.”  
+- A bloated or hard-to-navigate design would discourage casual users.
+
+### Strategic Insight
+The results confirm that our best opportunity lies in creating an efficient coordination ecosystem not a social app or content feed. By solving scheduling, communication, stat tracking, the app can become a key tool for teams and leagues.
+
