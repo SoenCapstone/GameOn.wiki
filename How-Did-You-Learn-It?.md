@@ -186,3 +186,16 @@ I learned TanStack Query and axios through the **official documentation** and ex
 These libraries proved to make the process much simpler and learning them will be a great asset to me professionally.
 
 ---
+
+# Samuel Collette 
+**GitHub:** [Vaqint](https://github.com/Vaqint)  
+**Student ID:** 40175048
+
+## How I Learned It
+I gained this understanding primarily through reading the official React Native documentation and through a lot of trial and error while building the app. By experimenting with different components and testing how layouts behaved across different devices, I gradually became more comfortable with the mobile-oriented structure of React Native and how it interacts with native system features through libraries like expo-router. 
+
+### Frontend-Backend Integration
+Since I hadn’t used Clerk before, I relied heavily on guidance from my peers who had more experience integrating it into Expo projects. They helped me understand how Clerk handles user authentication using a publishable key, how it manages sessions, and how to protect routes within the app.
+
+### Industry standards
+In addition, I learned about industry standards for organizing code — specifically, separating styles and components from the main logic files. I gained a deeper understanding of these concepts with help from my team members, who shared insights from their own experience working in React projects.
