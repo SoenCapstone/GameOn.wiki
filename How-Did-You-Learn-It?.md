@@ -217,7 +217,7 @@ I learned how to containerize our Spring Boot services by reading the official [
 This process taught me that before building anything, we need to understand the whole picture and make sure the feature is actually useful.
 
 ### GitHub Actions & CI/CD Pipeline 
-I learned GitHub Actions by reading the official GitHub Docs, testing the workflow, and experimenting with different triggers. After many failures, I figured out how to automatically build Docker images and push them to GitHub Container Registry whenever changes were merged.
+I learned GitHub Actions by reading the official GitHub Docs. After many failures, I figured out how to automatically build Docker images and push them to GitHub Container Registry whenever changes were merged.
 
 **Reflection:**  
 This taught me how automation reduces extra unneeded effort and ensures consistent builds across the team. It also helped me understand how proper CI/CD improves productivity and prevents deployment issues.
