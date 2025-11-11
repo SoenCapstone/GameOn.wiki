@@ -1,9 +1,13 @@
 **Meeting Minutes**
 
 Date: November 6, 2025
+
 Time: 9:00 PM
+
 Attendance: Asim, Johnny, Karim, Luca, Mahmoud, Maria, Zach, Renal, Danny, Lara
+
 Absence: Sam
+
 Note Taker: Maria 
 
 **Notes**
