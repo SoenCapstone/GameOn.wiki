@@ -50,7 +50,6 @@
 ```text
 Monthly Revenue: $1,800
 Annual Revenue: $1,800 x 12 = $21,600 + $100 for every 200 users 
-
 ```
 ## 12-Month Revenue Projection
 
