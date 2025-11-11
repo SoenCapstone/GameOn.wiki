@@ -163,4 +163,16 @@ Learned how to integrate authentication with Clerk. I gained a deeper understand
 I also learned about industry best practices in structuring React Native projects — specifically, how to separate style sheets and components from the main file to maintain cleaner, more modular, and reusable code. This separation improves readability, and makes debugging easier.
 
 ---
+# Gianluca Girardi  
+**GitHub:** [GianlucaGirardi](https://github.com/GianlucaGirardi)  
+**Student ID:** 40228370  
+
+## What I Needed to Learn  
+For the first release of our capstone project, I had to learn the following:
+
+### Clerk - Authentication and User Management
+I learned how to integrate Clerk for secure authentication and user management, implementing token based login flows and protecting frontend and backend routes via the provided hooks within the expo sdk.
+
+### Microservice architecture
+I learned how to create a scalable backend using microservices, enabling modular development and clear service boundaries. I learned how to centralize configuration with a Config Server, enable service registration and discovery through Eureka, simplify inter-service communication using OpenFeign and route external traffic via an API Gateway containing a security configuration.
 
