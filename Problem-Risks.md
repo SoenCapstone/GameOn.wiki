@@ -31,7 +31,7 @@ Digital communication channels can be used for bullying or inappropriate interac
 If leagues depend entirely on the platform, outages could disrupt real-world games and communication.
 
 **Mitigation:**
-- Offer downloadable or offline-friendly schedules.
+- offline-friendly schedules.
 - Encourage backup communication methods.
 
 ---
