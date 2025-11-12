@@ -41,7 +41,7 @@ Users unfamiliar with digital tools may struggle to access important league info
 
 **Mitigation:**
 - Keep the interface simple.
-- Offer printable information and easy instructions.
+- easy instructions.
 
 ---
 
