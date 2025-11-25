@@ -59,3 +59,6 @@ This diagram shows the general sequence for a user's interaction with our app an
 ### Sign In Sequence Diagram
 <img width="990" height="523" alt="image" src="https://github.com/user-attachments/assets/20f29da1-f55f-427b-9897-d3384f4c0864" />
 
+### Team Creation System Sequence Diagram
+<img width="1060" height="839" alt="image" src="https://github.com/user-attachments/assets/c6fa37e9-1872-423c-aec5-dd86b1268f1f" />
+
