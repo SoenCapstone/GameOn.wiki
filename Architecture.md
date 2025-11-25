@@ -62,3 +62,6 @@ This diagram shows the general sequence for a user's interaction with our app an
 ### Team Creation System Sequence Diagram
 <img width="1060" height="839" alt="image" src="https://github.com/user-attachments/assets/c6fa37e9-1872-423c-aec5-dd86b1268f1f" />
 
+### Team Search Sequence Diagram
+<img width="1096" height="429" alt="Image" src="https://github.com/user-attachments/assets/f37361dc-0432-49fb-a6b7-36e98fcc4fb8" />
+
