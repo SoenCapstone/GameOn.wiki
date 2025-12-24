@@ -65,3 +65,27 @@ This diagram shows the general sequence for a user's interaction with our app an
 ### Team Search Sequence Diagram
 <img width="1096" height="429" alt="Image" src="https://github.com/user-attachments/assets/f37361dc-0432-49fb-a6b7-36e98fcc4fb8" />
 
+### Messaging - Direct Message Sequence Diagram
+
+This diagram shows how two users exchange direct messages in real time using WebSockets, and how messages are persisted so they can be reloaded after refresh/reconnect.
+
+<img width="1536" height="1069" alt="Direct Message Sequence Diagram" src="https://github.com/user-attachments/assets/41671e56-51eb-4d10-9aae-bed07ceb2840" />
+
+### Messaging - Team/Event Group Chat Sequence Diagram
+
+This diagram shows how a team owner creates a group chat, how team members subscribe and exchange messages in real time, and how the `isEvent=true` rule locks membership from new additions.
+
+<img width="1598" height="1571" alt="Messaging - Team:Event Group Chat Sequence Diagram" src="https://github.com/user-attachments/assets/a12fdc97-61a6-4ae4-b258-9f337b6a344e" />
+
+---
+## d. Use Case Diagrams
+
+### Messaging - Use Case Diagram
+
+This diagram summarizes the messaging features supported: direct chat, team group chat, event chat constraints, and message history retrieval.
+
+<img width="812" height="1012" alt="Messaging - Use Case Diagram" src="https://github.com/user-attachments/assets/6c2ed762-1a57-4430-a8b3-39f0c92490b9" />
+
+
+
+
