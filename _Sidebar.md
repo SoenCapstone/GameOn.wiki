@@ -41,7 +41,9 @@
 
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#a-architecture-layer"> Architecture Layer </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#b-uml-class-diagram"> UML Class Diagram </a></li>
-<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#c-interactionsequence-diagrams"> Interaction/Sequence Diagrams </a></li>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture#c-interactionsequence-diagrams"> Interaction/Sequence Diagrams </a>
+<li><a href= "https://github.com/SoenCapstone/GameOn/wiki/Architecture/_edit#d-use-case-diagrams"> Use Case Diagrams </a>
+</li>
 
 </p></ol>
 <li><p><a href= "https://github.com/SoenCapstone/GameOn/wiki/UI-Mockups"> UI Mockups </a></p></li>
