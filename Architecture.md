@@ -1,5 +1,9 @@
 ## a. Architecture Layer
 
+<img width="979" height="946" alt="image" src="https://github.com/user-attachments/assets/9a026dc3-7e62-4aa3-b1b2-79f2d866a451" />
+
+This is a digram of the architecture
+
 ### System Block Diagram
 
 ![Front-end and Back-end components](https://github.com/SoenCapstone/GameOn/blob/main/Documentation/Design/Architecture/overall_block_diagram.png)
