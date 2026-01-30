@@ -1,146 +1,177 @@
 # App Revenue Projections
 
-This section outlines the projected revenue model for the platform based on the proposed monetization strategy, launch plan, and expected adoption patterns. The model prioritizes early adoption and validation through free access and trial mechanisms while establishing a sustainable long-term revenue stream through public leagues and teams.
+This section presents the projected revenue model for the platform based on its launch strategy, pricing structure, and expected user adoption. The model reflects the seasonal nature of amateur sports leagues while supporting recurring revenue through team subscriptions.
 
-The projections assume a gradual rollout focused on amateur and student sports organizations, with a target of **at least 50 public teams** active within the first year.
+The projections assume a growth-first rollout targeting student organizations and amateur leagues, with a goal of reaching **at least 50 public teams** within the first year.
 
 ---
 
-## Pricing Model
+## Pricing Structure
 
-The platform distinguishes between private and public usage. Private usage remains free to minimize friction, while public visibility and discoverability are monetized.
+The platform distinguishes between **leagues** (seasonal by definition) and **teams** (which may participate across multiple seasons).
 
-- **Public Team:** $10 per month  
-- **Public League Admin:** $15 per month  
+### Public Leagues (Seasonal)
+- **Flat price:** **$25 per season**
+- Covers public visibility, scheduling, and league management
+- One-time payment per 4–6 week season
 
-Alternative seasonal (flat-price) options are also considered for short 4–6 week leagues.
+### Public Teams
+Teams can choose one of two pricing options:
+- **Flat seasonal price:** **$30 per season**
+- **OR subscription:** **$15 per month**
+
+This dual-option model supports both casual teams and long-term recurring users.
 
 ---
 
 ## Revenue Streams
 
-### Private League Admins
+### Private Leagues and Teams
 - Completely free
-- Full access to private league and team management
 - No public visibility
-- Can convert to public leagues at any time
-
-This tier is intentionally free to support adoption and seed future public leagues.
+- Designed to reduce onboarding friction and seed future public participation
 
 ---
 
 ### Public League Admins
-- Receive a limited number of free public games through **Pro tokens**
-- After the trial period, continued public scheduling and visibility require **Pro access**
-- Pro access is available through:
-  - Monthly subscription ($15/month)
-  - Promotional or partner-issued Pro tokens
+- Pay a **flat seasonal fee** per league
+- No recurring subscription, aligned with league duration
+- May receive **trial access** via Pro tokens during early adoption
 
-**Assumed conversion rate:** 50%  
+**Assumed conversion rate:** 70%  
 **Payer:** League Admin
 
 ---
 
-### Private Teams
-- Free up to a sport-defined roster size
-- Expanded rosters unlocked via:
-  - Pro tokens, or
-  - Flat overage fee
-
-**Fee:** $5 per 5 additional players  
-**Estimated adoption:** 10% of private teams  
-**Payer:** Team Admin
-
----
-
 ### Public Teams
-- Appear in public listings and searchable spaces
-- Require Pro access to remain publicly visible
-- Pro access available via:
-  - Monthly subscription ($10/month)
-  - Token-based access during promotions
+- Required to pay for public visibility
+- Can choose between:
+  - Seasonal flat fee ($30), or
+  - Monthly subscription ($15)
 
-**Target scale:** 50+ public teams  
 **Assumed conversion rate:** 60%  
 **Payer:** Team Admin
 
 ---
 
-## Monetization Scenario A — Subscription-Based Model
+## Monetization Scenario A – Flat Seasonal Pricing
 
-This scenario assumes all public teams and leagues pay monthly subscriptions once trial periods end.
+This scenario assumes **both leagues and teams pay once per season**, matching the short duration of amateur leagues.
 
-### Monthly Revenue at Target Scale
-
-Assumptions:
+### Assumptions
 - 50 public teams
-- 60% of public teams are paying
 - 30 public leagues
-- 50% of public league admins are paying
+- 60% team conversion
+- 70% league conversion
+- 8 seasons per year (4–6 weeks each)
 
-| Segment | Paying Users | Monthly Fee | Monthly Revenue |
-|-------|--------------|-------------|-----------------|
-| Public Teams | 30 | $10 | $300 |
-| Public League Admins | 15 | $15 | $225 |
+### Revenue Per Season
 
-**Total Monthly Revenue:** **$525**  
-**Projected Annual Revenue:** **$6,300**
+| Segment        | Paying Users | Fee | Revenue |
+|---------------|--------------|-----|---------|
+| Public Teams  | 30           | $30 | $900    |
+| Public Leagues| 21           | $25 | $525    |
 
-This model provides stable, recurring revenue and supports long-term platform sustainability.
+**Total Revenue per Season:** **$1,425**
 
----
+### Yearly Projection – Seasonal Growth
 
-## Monetization Scenario B — Flat Seasonal Pricing (4–6 Week Leagues)
+| Season | Paying Teams | Team Revenue | Paying Leagues | League Revenue | Total Revenue |
+|-------:|-------------:|-------------:|---------------:|---------------:|--------------:|
+| 1 | 10 | $300 | 8  | $200 | $500 |
+| 2 | 15 | $450 | 10 | $250 | $700 |
+| 3 | 20 | $600 | 12 | $300 | $900 |
+| 4 | 25 | $750 | 15 | $375 | $1,125 |
+| 5 | 28 | $840 | 18 | $450 | $1,290 |
+| 6 | 30 | $900 | 21 | $525 | $1,425 |
+| 7 | 30 | $900 | 21 | $525 | $1,425 |
+| 8 | 30 | $900 | 21 | $525 | $1,425 |
 
-This scenario charges a single fee per season rather than recurring subscriptions, aligning better with short amateur seasons.
-
-### Flat Seasonal Pricing
-- **Public Team:** $15 per season  
-- **Public League Admin:** $20 per season  
-
-### Revenue Per Season at Target Scale
-
-| Segment | Paying Users | Season Fee | Revenue |
-|-------|--------------|------------|---------|
-| Public Teams | 30 | $15 | $450 |
-| Public League Admins | 15 | $20 | $300 |
-
-**Total Revenue per Season:** **$750**
-
-If the platform runs approximately **8 short seasons per year**:
-
-**Projected Annual Revenue:** **$6,000**
-
-This model reduces subscription friction and aligns monetization with league schedules.
+**Total Annual Revenue (Seasonal Model):** **$11,400 CAD**
 
 ---
 
-## Comparison of Monetization Models
+## Monetization Scenario B – Team Subscription Model
 
-| Model | Payment Type | Advantages | Considerations |
-|------|-------------|------------|----------------|
-| Subscription | Monthly recurring | Predictable revenue, scalable | Higher churn risk |
-| Seasonal (Flat) | Per-season | Easier onboarding, aligns with leagues | Revenue is less consistent |
+In this scenario, **leagues remain seasonal**, but teams opt into monthly subscriptions.
 
-A hybrid approach may be adopted, offering seasonal pricing initially and incentivizing subscriptions for returning leagues and teams.
+### Assumptions
+- 50 public teams
+- 60% of teams subscribe (30 teams)
+- 30 public leagues
+- 70% league conversion
+- Average active months per team: 10 months/year
+
+### Monthly Team Subscription Projection
+
+| Month | Paying Teams | Monthly Revenue |
+|------:|-------------:|----------------:|
+| 1 | 8  | $120 |
+| 2 | 12 | $180 |
+| 3 | 16 | $240 |
+| 4 | 20 | $300 |
+| 5 | 24 | $360 |
+| 6 | 28 | $420 |
+| 7 | 30 | $450 |
+| 8 | 30 | $450 |
+| 9 | 30 | $450 |
+| 10 | 30 | $450 |
+| 11 | 30 | $450 |
+| 12 | 30 | $450 |
+
+**Total Team Subscription Revenue (Year):** **$4,500 CAD**
+
+### Seasonal League Revenue (Yearly)
+
+| Season | Paying Leagues | Revenue |
+|-------:|---------------:|--------:|
+| 1 | 10 | $250 |
+| 2 | 12 | $300 |
+| 3 | 15 | $375 |
+| 4 | 18 | $450 |
+| 5 | 21 | $525 |
+| 6 | 21 | $525 |
+| 7 | 21 | $525 |
+| 8 | 21 | $525 |
+
+**Total League Revenue (Year):** **$4,200 CAD**
+
+### Total Annual Revenue (Subscription Scenario)
+
+| Source | Annual Revenue |
+|-------|----------------|
+| Team Subscriptions | $4,500 |
+| League Seasonal Fees | $4,200 |
+| **Total** | **$8,700 CAD** |
+
+---
+
+## Yearly Revenue Projection Summary
+
+| Model | Estimated Annual Revenue |
+|------|--------------------------|
+| Flat Seasonal Pricing | **~$11,400 CAD** |
+| Team Subscription Model | **~$8,700 CAD** |
 
 ---
 
 ## Key Assumptions
 
-- Early growth is driven by campus outreach and partner organizations
-- Pro tokens delay early monetization but increase conversion and retention
-- Public teams are the primary revenue driver
-- Conversion rates are conservative to reflect early-stage adoption
-- Additional sports and regions will increase revenue potential beyond Year 1
+- Leagues are seasonal and charged per season
+- Teams may persist across seasons and benefit from subscriptions
+- Pro tokens delay early monetization but improve long-term conversion
+- Conservative conversion rates reflect early-stage adoption
+- Growth is driven by campus outreach and amateur leagues
 
 ---
 
-## First-Year Revenue Summary
+## Strategic Outlook
 
-| Scenario | Estimated Annual Revenue |
-|--------|--------------------------|
-| Subscription-Based | ~$6,300 CAD |
-| Seasonal Flat Pricing | ~$6,000 CAD |
+The flat seasonal model generates higher short-term revenue, while the subscription model prioritizes retention and predictable cash flow. A hybrid strategy may be used in practice, allowing teams to choose the pricing option that best fits their participation level.
 
-These projections reflect a **conservative, growth-first approach** appropriate for a first-year deployment. Revenue is expected to increase significantly in subsequent years as adoption scales and conversion rates improve.
+As adoption grows beyond Year 1:
+- Additional sports and regions will increase team density
+- Subscription conversion is expected to improve
+- The public API enables future B2B and partnership-based monetization
+
+This model supports sustainable growth while maintaining accessibility for amateur sports communities.
