@@ -77,6 +77,10 @@ This diagram shows how a team owner creates a group chat, how team members subsc
 
 <img width="1598" height="1571" alt="Messaging - Team:Event Group Chat Sequence Diagram" src="https://github.com/user-attachments/assets/a12fdc97-61a6-4ae4-b258-9f337b6a344e" />
 
+### Payment
+<img width="2238" height="1879" alt="payment diagram" src="https://github.com/user-attachments/assets/78cd7d9d-7f0b-4809-812f-36ba88f84025" />
+
+
 ---
 ## d. Use Case Diagrams
 
