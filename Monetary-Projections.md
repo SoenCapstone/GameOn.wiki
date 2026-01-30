@@ -1,114 +1,130 @@
-# App Revenue Projections
+# App Revenue Projections (Expanded Adoption Scenario)
+
+This revenue projection reflects a **scaled early-growth scenario** aligned with the platform’s launch strategy, partnerships, and token-based onboarding. The model assumes broader adoption through student organizations, amateur leagues, and public-facing teams, with a target of **at least 50 public teams** active within the first year.
+
+---
 
 ## Revenue Streams
 
 ### Private League Admins
 - **Completely free**
-- Full access to core league and team management features
-- No visibility in public spaces
-- Can convert to a public league at any time by purchasing **Pro access**
+- Full access to private league and team management
+- No public visibility
+- Can convert to public leagues at any time using **Pro access**
 
-This tier is intentionally free to reduce onboarding friction and maximize early adoption, especially for student and amateur leagues.
+This tier exists to maximize adoption and seed future public leagues.
 
 ---
 
 ### Public League Admins
-- Each admin receives a **limited number of free public games** (trial period) via **Pro tokens**
-- After the trial, continued public visibility and scheduling requires **Pro access**
-- Pro access can be unlocked via:
-  - **Monthly subscription:** $15/month  
-  - **Pro tokens** (distributed through promotions or partnerships)
+- Receive **free public games** via **Pro tokens** as a trial
+- After the trial period, continued public scheduling and visibility requires **Pro access**
+- Pro access available via:
+  - **Monthly subscription:** $15/month
+  - **Token-based access** (promotional / partner grants)
 
-**Assumed conversion:** 50% of trial users convert to paid  
+**Assumed conversion:** 50% of public league admins  
 **Responsible for payment:** League Admin
 
 ---
 
 ### Teams – Private
 - Free up to a sport-defined player limit
-- Once exceeded, teams may unlock expanded rosters using:
+- Expanded rosters unlocked via:
   - **Pro tokens**, or
-  - A small flat fee
+  - Flat overage fee
 
 **Fee:** $5 per 5 additional players  
-**Assumed adoption:** 10% of private teams exceed the free limit  
+**Assumed adoption:** 10% of private teams  
 **Responsible for payment:** Team Admin
-
-This model ensures casual teams remain free while power users contribute modestly.
 
 ---
 
 ### Teams – Public
-- Public teams can appear in searchable public spaces
-- Requires **Pro access** to maintain public visibility
+- Appear in public spaces and searchable listings
+- Require **Pro access** to maintain public visibility
 - Pro access available via:
-  - **Monthly subscription:** $10/month  
-  - **Token-based access** during promotional periods
+  - **Monthly subscription:** $10/month
+  - Token-based access during promotions
 
-**Assumed adoption:** 30% of public teams  
+**Target adoption:** **50+ public teams**  
+**Assumed conversion:** 60%  
 **Responsible for payment:** Team Admin
 
 ---
 
 ### Promotional & Partner Access
-To support early growth and validation:
-- **Free Pro tokens** are distributed to student sports organizations
-- **Time-limited Pro trials** are offered to high-visibility teams and leagues
-- Partner organizations may receive discounted or bundled Pro access
+To accelerate growth:
+- **Free Pro tokens** for student sports organizations
+- **Time-limited Pro trials** for high-visibility teams and leagues
+- Discounted Pro bundles for partnered leagues and advertisers
 
-These incentives prioritize adoption and retention over early revenue extraction.
+This approach prioritizes network effects and long-term retention over early revenue extraction.
 
 ---
 
-## Example Monthly Revenue Projection (Steady-State)
+## Example Monthly Revenue Projection (Scaled Scenario)
 
 | Segment              | Users | Fee        | Paying % | Monthly Revenue |
 |----------------------|-------|------------|----------|-----------------|
-| Public League Admins | 200   | $15 / mo   | 50%      | $1,500          |
-| Private Teams (Over) | 200   | $5 (flat)  | 10%      | $100            |
-| Public Teams         | 100   | $10 / mo   | 30%      | $300            |
+| Public League Admins | 120   | $15 / mo   | 50%      | $900            |
+| Private Teams (Over) | 400   | $5 (flat)  | 10%      | $200            |
+| Public Teams         | 50    | $10 / mo   | 60%      | $300            |
 
-**Total projected monthly revenue:** **$1,900**
+**Projected monthly revenue:** **$1,400**
 
 ---
 
-## Annual Projection (Steady-State)
+## Annual Revenue Projection (Scaled Scenario)
 
 ```text
-Monthly Revenue: $1,900
-Annual Revenue: $1,900 × 12 = $22,800
+Monthly Revenue: $1,400
+Annual Revenue: $1,400 × 12 = $16,800
 ```
-## 12-Month Revenue Projection (Gradual Rollout)
 
-| Month | Total League Admins | Paying Admins (50%) | Admin Revenue | Paying Private Teams | Private Team Revenue | Paying Public Teams | Public Team Revenue | Total Revenue |
-|------:|--------------------:|--------------------:|--------------:|---------------------:|---------------------:|--------------------:|--------------------:|--------------:|
-| 1 | 20 | 10 | $150 | 2 | $10 | 3 | $30 | $190 |
-| 2 | 25 | 12 | $180 | 3 | $15 | 5 | $50 | $245 |
-| 3 | 34 | 17 | $255 | 4 | $20 | 6 | $60 | $335 |
-| 4 | 46 | 23 | $345 | 5 | $25 | 8 | $80 | $450 |
-| 5 | 61 | 31 | $465 | 6 | $30 | 10 | $100 | $595 |
-| 6 | 79 | 40 | $600 | 7 | $35 | 13 | $130 | $765 |
-| 7 | 97 | 49 | $735 | 9 | $45 | 15 | $150 | $930 |
-| 8 | 119 | 60 | $900 | 11 | $55 | 18 | $180 | $1,135 |
-| 9 | 143 | 72 | $1,080 | 13 | $65 | 21 | $210 | $1,355 |
-| 10 | 169 | 85 | $1,275 | 14 | $70 | 24 | $240 | $1,585 |
-| 11 | 197 | 99 | $1,485 | 15 | $75 | 27 | $270 | $1,830 |
-| 12 | 227 | 114 | $1,710 | 15 | $75 | 30 | $300 | $2,085 |
+## 12-Month Revenue Projection (Scaled Adoption)
+
+| Month | Public Teams | Paying Public Teams (60%) | Public Team Revenue | Paying League Admins | Admin Revenue | Total Revenue |
+|------:|-------------:|--------------------------:|--------------------:|--------------------:|--------------:|--------------:|
+| 1 | 8 | 5 | $50 | 12 | $180 | $230 |
+| 2 | 12 | 7 | $70 | 15 | $225 | $295 |
+| 3 | 18 | 11 | $110 | 20 | $300 | $410 |
+| 4 | 25 | 15 | $150 | 26 | $390 | $540 |
+| 5 | 32 | 19 | $190 | 32 | $480 | $670 |
+| 6 | 38 | 23 | $230 | 38 | $570 | $800 |
+| 7 | 42 | 25 | $250 | 44 | $660 | $910 |
+| 8 | 45 | 27 | $270 | 50 | $750 | $1,020 |
+| 9 | 47 | 28 | $280 | 56 | $840 | $1,120 |
+| 10 | 49 | 29 | $290 | 60 | $900 | $1,190 |
+| 11 | 50 | 30 | $300 | 64 | $960 | $1,260 |
+| 12 | 52 | 31 | $310 | 68 | $1,020 | $1,330 |
 
 ---
 
 ## Key Assumptions
 
-- Early months prioritize **trial access and Pro tokens**, limiting early revenue
-- **50%** of public league admins convert after trial
-- Private team overages remain low (**10%**) to preserve accessibility
-- Public team visibility drives steady subscription uptake (**30% adoption**)
-- Growth accelerates after campus outreach and partner onboarding
+- Adoption is driven primarily by **campus outreach**, **student sports organizations**, and **partner leagues**
+- Public teams reach **50+ active teams by Month 11**
+- **60%** of public teams convert to paid Pro access
+- **50%** of public league admins convert after trial periods
+- Pro tokens delay early monetization but improve long-term retention
+- Growth stabilizes toward the end of Year 1
 
 ---
 
 ## First-Year Revenue Summary
 
-**Estimated total revenue (Year 1):** **~$12,100 CAD**
+**Estimated total revenue (Year 1):** **~$14,500–$17,000 CAD**
 
-This conservative estimate reflects a **growth-first monetization strategy**, prioritizing adoption, validation, and retention over early revenue extraction. Revenue is expected to scale more aggressively in Year 2 as trial users convert and partner leagues mature.
+This projection reflects a **growth-oriented monetization strategy**, prioritizing adoption and retention while building a sustainable revenue base.
+
+---
+
+## Strategic Outlook
+
+As adoption increases beyond Year 1:
+- Conversion from token-based trials to subscriptions is expected to increase
+- Additional sports and regions will raise public team density
+- Public API access enables future B2B, analytics, or partnership-based revenue streams
+
+This positions the platform for stronger monetization in Year 2 and beyond.
