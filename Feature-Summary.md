@@ -18,7 +18,7 @@ Epic: [Issue #10](https://github.com/SoenCapstone/GameOn/issues/10)
 
 This feature encompasses the navigation layout and its components. It also includes some basic pages that are navigable like a user profile.
 
-# Feature 3: Team Creation
+# Feature 3: Team Spaces
 Status: `IN PROGRESS`
 Epic: [Issue #53](https://github.com/SoenCapstone/GameOn/issues/53)
 
@@ -30,7 +30,7 @@ Epic: [Issue #38](https://github.com/SoenCapstone/GameOn/issues/38)
 
 This feature is centered around access levels for users within a team or league. It holds a set of permissions and roles and keeps track of roles assigned to users. This allows a variety of access levels depending
 
-# Feature 5: League Creation
+# Feature 5: League Spaces
 Status: `IN PROGRESS`
 Epic: [Issue #60](https://github.com/SoenCapstone/GameOn/issues/60)
 
