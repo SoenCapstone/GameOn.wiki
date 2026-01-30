@@ -95,6 +95,6 @@ This diagram summarizes the messaging features supported: direct chat, team grou
 
 This is the current design for entity-relationship diagram describing the futre plans for the systems.
 
-<img width="2350" height="1202" alt="image" src="https://github.com/user-attachments/assets/e02898e6-5a1c-4612-b692-77dcc8480c3d" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e02898e6-5a1c-4612-b692-77dcc8480c3d" />
 
 
