@@ -29,47 +29,21 @@
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation#c-result-analysis"> Result Analysis </a></li>
 <li><a href= "https://github.com/SoenCapstone/GameOn/wiki/User-Investigation#d-interpretation"> Interpretation </a></li>
 
-<li>
-  <p>
-    <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing">
-      Usability Testing
-    </a>
-  </p>
-</li>
-<ol>
-  <p>
-    <li>
-      <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#a-purpose-of-the-study">
-        Purpose of the Study
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#b-target-users-and-demographics">
-        Target Users and Demographics
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#c-testing-environment">
-        Testing Environment
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#d-test-methodology">
-        Test Methodology
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#e-usability-tasks">
-        Usability Tasks
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#f-testing-procedure">
-        Testing Procedure
-      </a>
-    </li>
-  </p>
-</ol>
+</p></ol>
+<li><p>
+  <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing">
+    Usability Testing
+  </a>
+</p></li>
+<ol><p>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#a-purpose-of-the-study">Purpose of the Study</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#b-target-users-and-demographics">Target Users and Demographics</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#c-testing-environment">Testing Environment</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#d-test-methodology">Test Methodology</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#e-usability-tasks">Usability Tasks</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#f-testing-procedure">Testing Procedure</a></li>
+</p></ol>
+
 
 
 </p></ol>
