@@ -125,9 +125,13 @@
  <li><p> Iteration 5 </p>
     <ul>
         <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-November-16,-2025-%E2%80%90-Retrospective-4">2025-11-16</a></li>
-        <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-December-21st,-2025">2025-12-21</a>
-</li>
+        <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-December-21st,-2025">2025-12-21</a></li>
     </ul>
+  <li><p> Iteration 8 </p>
+     <ul>
+        <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-January-22,-2026">2026-01-22</a></li>
+     </ul>
+  </li>
 </ul>
 
 <li><p> Disclaimers </p></li>
