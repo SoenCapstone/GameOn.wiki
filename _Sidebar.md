@@ -130,6 +130,7 @@
   <li><p> Iteration 8 </p>
      <ul>
         <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-January-22,-2026">2026-01-22</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Meeting-Minutes-%E2%80%90-January-26,-2026">2026-01-26</a></li>
      </ul>
   </li>
 </ul>
