@@ -44,10 +44,6 @@
   <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#f-testing-procedure">Testing Procedure</a></li>
 </p></ol>
 
-
-
-</p></ol>
-
 </ol>
 
 <li><p> Technical Design </p></li>
