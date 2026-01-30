@@ -1,116 +1,154 @@
-
 ## a. Security
 
-The rollout plan focuses on keeping all user data, tokens, and system information safe during deployment.
+The rollout plan focuses on keeping all user data, tokens, and system information secure during deployment and public operation.
 
-All important credentials (like API keys, database URLs, and Clerk tokens) are stored securely using environment files and **GitHub Secrets**.  
-The system uses **HTTPS** to make sure all communication between the app and the backend is protected.  
-**Clerk** manages user authentication and ensures only verified users can log in and stay connected securely.  
-**Role-based access control (RBAC)** is used to control who can do what in the app (for example, Admin, Coach, Player).  
-The **API Gateway**, built with Spring Boot, handles all requests from the app and checks permissions before allowing access to any of the **Go microservices**.  
-Each service runs inside its own **Docker container** to keep things separate and safe.  
-We also use **Dependabot** and **CodeQL** in GitHub to automatically find and alert us about security issues or vulnerable dependencies.
+All sensitive credentials (API keys, database URLs, Clerk tokens, AWS credentials) are stored securely using **environment variables** and **GitHub Secrets**.  
+The backend is fully deployed on **AWS EC2**, with all services communicating over **HTTPS** to protect data in transit.  
+**Clerk** manages user authentication and ensures only verified users can access protected resources.  
+**Role-Based Access Control (RBAC)** is enforced across the platform to restrict actions based on user roles (Admin, Coach, Player).  
+
+All **seven microservices** run inside isolated **Docker containers** on EC2 instances and are orchestrated using **Docker Compose**, reducing the attack surface and limiting blast radius between services.  
+A public-facing **API Gateway** (Spring Boot) routes all external traffic, validates authentication tokens, and enforces permissions before forwarding requests to the **Go-based microservices**.  
+
+Security tooling includes:
+- **Dependabot** for vulnerable dependency detection  
+- **CodeQL** for static security analysis  
+- **AWS Security Groups** to restrict inbound and outbound traffic to required ports only  
 
 **Main Risk:**  
-There was a risk of exposing credentials or mismanaging authentication when switching from Keycloak to Clerk.
+Exposing services through a public API and managing credentials across cloud infrastructure.
 
 **Mitigation:**  
-We fixed this by moving all tokens and secrets into secure GitHub storage and refactoring the authentication flow early in the project.  
-The API Gateway now verifies every request, and Clerk handles authentication end-to-end, reducing the risk of token leaks or insecure sessions.
+All services are only accessible through the API Gateway, which performs authentication and authorization checks on every request.  
+Secrets are never hardcoded and are injected at runtime.  
+AWS security rules restrict direct access to EC2 services, significantly reducing the risk of unauthorized access or credential leakage.
 
+---
 
 ## b. Performance
 
-The goal is to make sure GameOn runs smoothly and quickly for all users.
+The goal is to ensure GameOn performs reliably and scales smoothly under real-world usage.
 
-The app uses **Docker Compose** to run all microservices in a stable and consistent way across different setups.  
-**JMeter** is used to test how the system performs with many users at once.  
-The **API Gateway** helps reduce response time by routing requests efficiently and avoiding repeated calls.  
-Each **Go service** is designed to be fast and lightweight.  
-On the frontend, **React Native/Expo** uses lazy loading and optimized builds so the app opens faster and runs better.  
-**GitHub Actions** runs automated tests (unit, integration, and end-to-end) every time new code is pushed.  
-**SonarCloud** checks performance, code quality, and test coverage before anything is merged.
+The backend is fully deployed on **AWS EC2**, benefiting from cloud reliability and consistent performance.  
+All microservices are containerized using **Docker** and orchestrated via **Docker Compose**, ensuring predictable startup and service communication.  
+The **API Gateway** optimizes request routing and reduces unnecessary network overhead.  
+Each **Go microservice** is designed to be lightweight, fast, and independently scalable.  
+
+Performance testing and optimization tools include:
+- **JMeter** for load and concurrency testing  
+- **GitHub Actions** for automated testing (unit, integration, end-to-end)  
+- **SonarCloud** for performance, code quality, and coverage analysis  
+
+On the frontend, **React Native / Expo** uses optimized builds and lazy loading to improve startup time and responsiveness.
 
 **Benchmark Target:**  
-The platform should handle around **100 users at the same time**, with API response times under **500 ms** during tests.
+- Support **100+ concurrent users**  
+- Maintain average API response times under **500 ms** during load testing  
 
+---
 
 ## c. Deployment Plan
 
-Deployment is done step by step to make sure everything works correctly before the public release.  
-Our project uses **GitHub** as the main platform for version control, testing, and integration.  
-Every new feature or change goes through a clean and organized process to keep the project stable.
+Deployment follows a structured and cloud-ready process to ensure stability, security, and scalability.
+
+The backend is fully deployed on **AWS EC2**, with a **microservices architecture** exposed through a **public API**.
+
+### **Deployment Architecture**
+- Fully deployed backend on **AWS EC2**
+- **7 microservices**  
+- All services containerized using **Docker**
+- Orchestrated using **Docker Compose**
+- Publicly accessible via **API Gateway**
+
+---
 
 ### **Deployment Workflow**
 
 **1. Branch Creation**  
-Each developer works on a separate feature branch (for example, `feature/role-manager` or `fix/login-bug`).  
-This keeps the `main` branch stable and prevents unfinished code from being merged too early.
+Developers work on isolated feature or fix branches (e.g., `feature/payments`, `fix/invite-flow`) to keep the `main` branch stable.
 
 **2. Pull Request (PR)**  
-When a feature is ready, the developer opens a Pull Request (PR) to merge into `main`.  
-PRs must include a clear description, link to their issue, and screenshots or testing notes when needed.
+When ready, a PR is opened against `main` with:
+- Clear description  
+- Linked issue  
+- Testing notes or screenshots when applicable  
 
 **3. Automated Checks**  
-**GitHub Actions** automatically runs all tests and code quality checks:
-
-- Unit and integration tests for Go and Spring Boot  
+**GitHub Actions** automatically runs:
+- Unit and integration tests (Go + Spring Boot)  
 - Frontend tests (Jest, Cypress)  
-- Static analysis and security scans with SonarCloud and CodeQL  
+- Security and quality checks (SonarCloud, CodeQL)  
 
-If any test fails, the merge is blocked until the issue is fixed.
+PRs cannot be merged unless all checks pass.
 
 **4. Code Review & Approval**  
-Every PR must be reviewed and approved by at least one teammate before merging.  
-This ensures code consistency, better readability, and shared understanding.
+Each PR must be reviewed and approved by at least one teammate to ensure quality, consistency, and shared understanding.
 
-**5. Merge to Main**  
-Once approved, the PR is merged into the `main` branch.  
-**GitHub Actions** runs one last test suite to confirm that the main build still passes.
+**5. Deployment to AWS EC2**  
+After merging to `main`:
+- Docker images are built  
+- Containers are deployed to **AWS EC2**  
+- Services are started using **Docker Compose**  
+- The public **API Gateway** exposes the backend endpoints  
 
+---
 
 ## Release Plans
 
-Each release stage serves a specific purpose and helps validate the system step by step before the final rollout:
+Each release stage validates the system progressively and supports adoption growth.
 
-**1. Release to Stakeholder (at each sign-off)**  
-After each major milestone, a build is shared with project stakeholders or supervisors for approval.  
-This helps ensure that key requirements are met and that progress aligns with the project goals.
+**1. Stakeholder Release (Milestone Sign-Off)**  
+Each major milestone is deployed to AWS and shared with stakeholders for validation and approval.
 
-**2. Release to Family and Friends**  
-A small informal release shared with close testers, classmates, or friends.  
-This stage focuses on collecting quick feedback on usability, layout, and user flow before opening testing to a larger group.
+**2. Friends & Family Release**  
+An early cloud-based release for close testers and classmates to collect quick usability and flow feedback.
 
-**3. Alpha Release (trusted testers)**  
-A limited release given to stakeholders’ trusted testers or internal users.  
-The goal is to verify functionality, catch major bugs, and confirm that authentication, navigation, and key features work as expected.
+**3. Alpha Release (Trusted Testers)**  
+Limited access to trusted testers to validate:
+- Authentication and RBAC  
+- Team creation and messaging  
+- Payments and public league flows  
 
-**4. Beta Release (early users)**  
-A wider release shared with selected external users to test performance and reliability under more realistic usage.  
-Feedback from this phase helps improve stability, polish the UI, and optimize performance.
+**4. Beta Release (Early Users)**  
+Expanded release to selected external users to test performance, reliability, and real-world usage on AWS infrastructure.
 
 **5. Full Release**  
-The final version of GameOn, incorporating all feedback and final fixes.  
-This build is used for presentation, grading, and public demonstration as the stable, production-ready release.
+Final production-ready deployment of GameOn, incorporating all feedback and optimizations.
 
+---
 
+## Rollout & Growth Strategy
 
-### Monitoring After Release
+To encourage adoption and real-world usage:
 
-After merging to main, logs and test results are monitored through **GitHub Actions** and **Docker Compose logs**.  
-The team verifies that all services run correctly after each release and ensures that no errors occur during execution.
+- Partner with **advertisement agencies or sports organizations** interested in amateur and semi-professional leagues  
+- Offer **free “Pro tokens”** to student sports organizations as an incentive to onboard teams  
+- Provide **limited-time Pro feature trials** to well-known teams or leagues to showcase platform value  
 
+These strategies help drive early adoption while gathering meaningful feedback from real users.
 
+---
 
-### Rollback Plan
+## Monitoring After Release
 
-If a deployment introduces a problem or fails tests:
-- The branch is reverted to the previous working commit using Git history.  
-- The issue is fixed in a new branch and resubmitted through a PR.  
-- The main branch stays stable since all merges must pass testing and review before deployment.
+After deployment to AWS:
+- Service logs are monitored through **Docker Compose logs**  
+- CI/CD results are tracked via **GitHub Actions**  
+- API behavior and errors are reviewed regularly to ensure system stability  
 
+---
+
+## Rollback Plan
+
+If an issue occurs after deployment:
+- The system is reverted to the last stable Docker image and Git commit  
+- The issue is fixed in a new branch  
+- A new PR is created and redeployed through the same pipeline  
+
+This ensures the production environment remains stable at all times.
+
+---
 
 ## Deployment and Release Diagram
 
-
-<img width="762" height="1574" alt="image" src="https://github.com/user-attachments/assets/cdca6f7a-77c2-4538-9bfb-3bd99b8c51e8" />
+<img width="762" height="1574" alt="Deployment and Release Diagram" src="https://github.com/user-attachments/assets/cdca6f7a-77c2-4538-9bfb-3bd99b8c51e8" />
