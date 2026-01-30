@@ -37,7 +37,7 @@ Epic: [Issue #60](https://github.com/SoenCapstone/GameOn/issues/60)
 This feature is for creating a league, which would hold a collection of teams and would be able to schedule games internally or with other leagues.
 
 # Feature 6: User Messaging
-Status: `NOT STARTED`
+Status: `COMPLETE`
 Epic: [Issue #42](https://github.com/SoenCapstone/GameOn/issues/42)
 
 This feature is for the internal messaging in the app. For texting between different users and within teams/leagues.
