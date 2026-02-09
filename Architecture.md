@@ -84,6 +84,13 @@ This diagram shows how a team owner creates a group chat, how team members subsc
 ### Payment
 <img width="2238" height="1879" alt="payment diagram" src="https://github.com/user-attachments/assets/78cd7d9d-7f0b-4809-812f-36ba88f84025" />
 
+### Team Match
+<img width="1864" height="3726" alt="team_match" src="https://github.com/user-attachments/assets/36d491d6-ed76-4757-afdb-6aaf245be78e" />
+
+### League Match
+<img width="1555" height="2518" alt="league match" src="https://github.com/user-attachments/assets/34db2ce9-4f8b-449b-8294-9674f8bfdcf0" />
+
+
 
 ---
 ## d. Use Case Diagrams
