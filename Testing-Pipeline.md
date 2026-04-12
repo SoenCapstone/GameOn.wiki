@@ -48,7 +48,7 @@ Integration tests validate <strong>clerk </strong> authentication and authorizat
 <p>End-to-end testing validates complete workflows from a user’s perspective, covering both frontend and backend.</p>
 <ul>
 <li>
-<p><strong>Tool:</strong> <strong>Cypress</strong> (for mobile web builds and automated UI testing).</p>
+<p><strong>Tool:</strong> <strong> Maestro </strong> (for mobile web builds and automated UI testing).</p>
 </li>
 
 </ul>
