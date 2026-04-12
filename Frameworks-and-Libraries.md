@@ -27,7 +27,7 @@ Each library or framework was selected to improve scalability, maintainability, 
 ## Frontend Libraries
 
 - **@clerk/clerk-expo (v2.17.3)** — Handles user authentication, registration, and session management through Clerk’s secure API.  
-- **React / React Native / Expo SDK 54** — The foundation of the frontend, providing cross-platform native UI components for Android and iOS.  
+- **React / React Native / Expo SDK 55** — The foundation of the frontend, providing cross-platform native UI components for Android and iOS.  
 - **@react-navigation/native**, **@react-navigation/bottom-tabs**, **@react-navigation/elements** — Implement navigation stacks and tab-based layouts for a consistent user flow.  
 - **Axios (v1.13.1)** — Manages HTTP communication between the React Native frontend and backend microservices.  
 - **@tanstack/react-query (v5.90.5)** — Handles API caching, background synchronization, and server state management for optimized performance.  
