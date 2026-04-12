@@ -106,10 +106,15 @@ This diagram summarizes the messaging features supported: direct chat, team grou
 
 ### This is the current design for entity-relationship diagram describing the futre plans for the systems.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e02898e6-5a1c-4612-b692-77dcc8480c3d" />
+<img width="1250" height="426" alt="image" src="https://github.com/user-attachments/assets/e02898e6-5a1c-4612-b692-77dcc8480c3d" />
 
 ### This is the current ERD related to the Matches entity:
 <img width="1250" height="426" alt="SOEN490_GameOn_Matches" src="https://github.com/user-attachments/assets/e9bcec6f-f4b3-4692-9a3b-05c3a31a887c" />
 
+### This is the current ERD relating to Space Posting:
+<img width="772" height="326" alt="image" src="https://github.com/user-attachments/assets/37f721ae-1ca7-4708-bef8-02a832d7d910" />
+
+### This is the current ERD relating to the play maker
+<img width="1767" height="263" alt="image" src="https://github.com/user-attachments/assets/48e1eec6-1b4b-42d8-9f97-7f8020f27460" />
 
 
