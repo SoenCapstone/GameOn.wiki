@@ -68,18 +68,6 @@ Validating usability, navigation, and end-user satisfaction.</p>
 </ul>
 <p>Feedback from UAT sessions is used to improve user experience and address usability issues before release.</p>
 <hr>
-<h4><strong>5. Load and Performance Testing</strong></h4>
-<p>To ensure system scalability and responsiveness under high usage:</p>
-<ul>
-<li>
-<p><strong>Tool:</strong> <strong>JMeter</strong> (for backend load simulation).</p>
-</li>
-<li>
-<p><strong>Goal:</strong><br>
-Simulate concurrent users (e.g., multiple players joining events simultaneously) and analyze latency, throughput, and resource utilization.</p>
-</li>
-</ul>
-<hr>
 <h3><strong>Testing Coverage and Quality Gates</strong></h3>
 <ul>
 <li>
