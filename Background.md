@@ -1,7 +1,6 @@
 # Context
-Different types of amateur or semi-professional sport leagues consistently face organizational challenges that can cause problems in therms of  the player engagement, the game flow and the efficiency of administration work. Some examples are:
-* Absences that are last minute, which leaves teams struggling to find substitute players on time. 
-* Conflict of schedule between the venues and the teams playing, which requires a lot of coordination that tedious and manual.
+Different types of amateur or semi-professional sport leagues consistently face organizational challenges that can cause problems in terms of  the player engagement, the game flow and the efficiency of administration work. Some examples are:
+* Absences that are last minute, which leaves teams struggling to find substitute players on time.
 * Payment handling that is fragmented, which is often spread across systems like e-transfer, cash and reminders that are informal.
 
 The league management applications currently in the market (like PlayPass, LeagueRepublic and TeamSnap) only tackles partial aspects of the process (mostly communication or scheduling), but none of them give an unified and automated system that takes care of rosters, scheduling and real-time substitution under one multi-sport platform.
