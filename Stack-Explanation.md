@@ -13,8 +13,7 @@ Each service follows a clean layered structure — controller, service, reposito
 ***
 
 ## Frontend — React Native
-The frontend is developed using React Native 0.81.4 with Expo SDK 54, allowing the same codebase to be deployed on both Android and iOS. React Native was chosen because:
-* It enables cross-platform compatibility with a native-like performance.
+The frontend is developed using React Native with Expo SDK 55. React Native was chosen because:
 * It allows for rapid UI iteration thanks to hot reloading and reusable components.
 * The team had prior experience with React from previous web projects, reducing the learning curve.
 * It integrates seamlessly with backend APIs via Axios and React Query for smooth data synchronization.
