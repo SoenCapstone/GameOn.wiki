@@ -16,7 +16,7 @@ This diagram shows the various components for the front-end and back-end.
 
 This is a general domain model of the application
 
-<img width="3469" height="2427" alt="image" src="https://github.com/user-attachments/assets/f3e5b43b-7b1c-4495-96a7-46726c3d0f26" />
+<img width="1500" height="800" alt="image" src="https://github.com/user-attachments/assets/f3e5b43b-7b1c-4495-96a7-46726c3d0f26" />
 
 ### User Domain – Class Diagram
 
