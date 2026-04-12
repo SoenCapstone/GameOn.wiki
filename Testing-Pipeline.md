@@ -127,14 +127,6 @@ Simulate concurrent users (e.g., multiple players joining events simultaneously)
 </ul>
 </li>
 <li>
-<p><strong>End-to-End Testing:</strong></p>
-<ul>
-<li>
-<p>Cypress tests run automatically on PRs to validate main user flows.</p>
-</li>
-</ul>
-</li>
-<li>
 <p><strong>Quality Gate Validation:</strong></p>
 <ul>
 <li>
