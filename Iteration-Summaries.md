@@ -30,7 +30,7 @@ Most planned tasks were completed on schedule. Several wiki pages were finalized
 
 ---
 
-## e. Iteration 5 Report
+## e. Iteration 5
 
 During this iteration, the team produced mockups for user-to-user chat functionality, helping define the structure and flow of the messaging experience. The backend CI/CD pipeline was updated to build and test additional backend services automatically.
 
@@ -46,7 +46,7 @@ Despite this, several important updates were completed. The front end received n
 
 ---
 
-## g. Iteration 7 Report
+## g. Iteration 7
 
 Iteration 7 focused heavily on completing one of the core features outlined in the project proposal: **messaging**. Several key user stories were completed, including full messaging UI integration and backend support.
 
@@ -54,8 +54,38 @@ Additional work included the Play Maker feature design, team invitation UI, seas
 
 ---
 
-## h. Iteration 8 Report
+## h. Iteration 8
 
 During this sprint, the most significant addition was the implementation of **Stripe-based payments** for public leagues, developed within the backend **Leagues** microservice and fully integrated with the front end.
 
 Additional features included league and team integrations such as invitations, as well as visual refinements across the application, including updates to the Play Maker feature and overall UI polish. Usability testing was conducted during this iteration, and the application was successfully deployed, marking a major step toward production readiness.
+
+---
+
+## i. Iteration 9
+
+Due to the short release time, not as much as anticipated was accomplished, the main stride being the post board on team pages. But significant progress was made to start implementing Matches, conceptual design and a lot of important tasks.
+
+---
+
+## j. iteration 10
+
+During this sprint, the focus was on completing the League Board feature, integrating League Announcement posts in the backend, finalizing the Matches UI integration with backend APIs, improving Playmaker functionality, and continuing layout modernization across the app. Additional work included referee registration and preferences flow, reusable form components, styling updates to match Figma, and backend endpoints to support new frontend functionality.
+
+---
+
+## k. iteration 11
+
+During this iteration, the team focused on improving stability, fixing critical bugs, and enhancing match-related features. The main highlight of the sprint was the implementation of venue management and map integration for team matches, enabling a more complete and realistic scheduling experience. In parallel, significant frontend cleanup was performed by removing unsafe any types, and multiple UI/UX bugs related to the referee flow were resolved. Additional efforts were also made toward improving backend testing coverage and addressing issues identified in previous releases.
+
+---
+
+## l. iteration 12
+
+During this iteration, the team focused on completing core competitive features such as league standings, match scheduling improvements, score submission, and team management pages. Significant backend work was done to support match result submission, replacement players, and scheduling conflict handling. On the frontend, new pages were implemented for submitting match scores and displaying standings, while existing systems such as team settings and member management were finalized.
+
+---
+
+## m. iteration 13
+
+
