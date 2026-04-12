@@ -11,7 +11,6 @@ All **seven microservices** run inside isolated **Docker containers** on EC2 ins
 A public-facing **API Gateway** (Spring Boot) routes all external traffic, validates authentication tokens, and enforces permissions before forwarding requests to the **Go-based microservices**.  
 
 Security tooling includes:
-- **Dependabot** for vulnerable dependency detection  
 - **CodeQL** for static security analysis  
 - **AWS Security Groups** to restrict inbound and outbound traffic to required ports only  
 
@@ -35,8 +34,7 @@ The **API Gateway** optimizes request routing and reduces unnecessary network ov
 Each **Go microservice** is designed to be lightweight, fast, and independently scalable.  
 
 Performance testing and optimization tools include:
-- **JMeter** for load and concurrency testing  
-- **GitHub Actions** for automated testing (unit, integration, end-to-end)  
+- **GitHub Actions** for automated testing  
 - **SonarCloud** for performance, code quality, and coverage analysis  
 
 On the frontend, **React Native / Expo** uses optimized builds and lazy loading to improve startup time and responsiveness.
@@ -75,8 +73,8 @@ When ready, a PR is opened against `main` with:
 
 **3. Automated Checks**  
 **GitHub Actions** automatically runs:
-- Unit and integration tests (Go + Spring Boot)  
-- Frontend tests (Jest, Cypress)  
+- Unit tests (Go + Spring Boot)  
+- Frontend tests (Jest)  
 - Security and quality checks (SonarCloud, CodeQL)  
 
 PRs cannot be merged unless all checks pass.
@@ -97,22 +95,19 @@ After merging to `main`:
 
 Each release stage validates the system progressively and supports adoption growth.
 
-**1. Stakeholder Release (Milestone Sign-Off)**  
-Each major milestone is deployed to AWS and shared with stakeholders for validation and approval.
-
-**2. Friends & Family Release**  
+**1. Friends & Family Release**  
 An early cloud-based release for close testers and classmates to collect quick usability and flow feedback.
 
-**3. Alpha Release (Trusted Testers)**  
+**2. Alpha Release (Trusted Testers)**  
 Limited access to trusted testers to validate:
 - Authentication and RBAC  
 - Team creation and messaging  
 - Payments and public league flows  
 
-**4. Beta Release (Early Users)**  
+**3. Beta Release (Early Users)**  
 Expanded release to selected external users to test performance, reliability, and real-world usage on AWS infrastructure.
 
-**5. Full Release**  
+**4. Full Release**  
 Final production-ready deployment of GameOn, incorporating all feedback and optimizations.
 
 ---
@@ -122,8 +117,7 @@ Final production-ready deployment of GameOn, incorporating all feedback and opti
 To encourage adoption and real-world usage:
 
 - Partner with **advertisement agencies or sports organizations** interested in amateur and semi-professional leagues  
-- Offer **free “Pro tokens”** to student sports organizations as an incentive to onboard teams  
-- Provide **limited-time Pro feature trials** to well-known teams or leagues to showcase platform value  
+- Collaborate with **sports influencers and local coaches** to host online events, webinars, or demos, showcasing the platform’s features in action 
 
 These strategies help drive early adoption while gathering meaningful feedback from real users.
 
