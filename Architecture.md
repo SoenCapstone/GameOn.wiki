@@ -104,8 +104,12 @@ This diagram summarizes the messaging features supported: direct chat, team grou
 ---
 ## e. ER Diagram
 
-This is the current design for entity-relationship diagram describing the futre plans for the systems.
+### This is the current design for entity-relationship diagram describing the futre plans for the systems.
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e02898e6-5a1c-4612-b692-77dcc8480c3d" />
+
+### This is the current ERD related to the Matches entity:
+<img width="1250" height="426" alt="SOEN490_GameOn_Matches" src="https://github.com/user-attachments/assets/e9bcec6f-f4b3-4692-9a3b-05c3a31a887c" />
+
 
 
