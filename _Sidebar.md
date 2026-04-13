@@ -31,7 +31,7 @@
 
 </p></ol>
 <li><p>
-  <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing">
+  <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-2">
     Usability Testing
   </a>
 </p></li>
