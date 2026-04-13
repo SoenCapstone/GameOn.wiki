@@ -38,7 +38,7 @@ Testing Environment:
 - High engagement with core features  
 - Main drop-off occurs at score submission (31%)
 - Users who completed tasks did so quickly (low friction)  
-- ~47% of users engaged with Playmaker organically  
+- ~47% of users engaged with Playmaker  
 
 ---
 
