@@ -4,7 +4,7 @@
 **Time:** 10:00 PM  
 **Note Taker:** Maria  
 **Attendance:** Asim, Johnny, Karim, Luca, Zach, Renal, Danny, Lara, Mahmoud, Sam 
-**Absences:** None  
+
 
 ---
 
