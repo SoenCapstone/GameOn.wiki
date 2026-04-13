@@ -46,16 +46,16 @@
 </li>
 
 <li><p>
-  <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#g-study-overview--methodology">
+  <a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3">
     Usability Testing – Release 3
   </a>
 </p></li>
 <ol>
-  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#g-study-overview--methodology">Study Overview & Methodology</a></li>
-  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#h-results-summary">Results Summary</a></li>
-  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#i-identified-usability-issues">Identified Usability Issues</a></li>
-  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#j-next-steps--improvements">Next Steps / Improvements</a></li>
-  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#k-key-difference-from-previous-testing">Key Difference from Previous Testing</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#a-study-overview-and-methodology">Study Overview & Methodology</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#b-results-summary">Results Summary</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#c-identified-usability-issues">Identified Usability Issues</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#d-next-steps--improvements">Next Steps / Improvements</a></li>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#e-key-difference-from-previous-testing">Key Difference from Previous Testing</a></li>
 </ol>
 </ol>
 
