@@ -3,7 +3,6 @@
 **Date:** March 21, 2026  
 **Time:** 9:00 PM  
 **Note Taker:** Maria  
-
 **Attendance:** Asim, Johnny, Karim, Luca, Zach, Renal, Danny, Lara, Mahmoud, Sam  
 
 ---
