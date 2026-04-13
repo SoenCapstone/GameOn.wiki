@@ -43,7 +43,20 @@
   <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#e-usability-tasks">Usability Tasks</a></li>
   <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing#f-testing-procedure">Testing Procedure</a></li>
 </p></ol>
+</li>
 
+<li><p>
+  <a href="#">
+    Usability Testing – Release 3
+  </a>
+</p></li>
+<ol><p>
+  <li>Study Overview & Methodology</li>
+  <li>Results Summary</li>
+  <li>Identified Usability Issues</li>
+  <li>Next Steps / Improvements</li>
+  <li>Key Difference from Previous Testing</li>
+</p></ol>
 </ol>
 
 <li><p> Technical Design </p></li>
