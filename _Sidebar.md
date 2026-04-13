@@ -50,13 +50,14 @@
     Usability Testing – Release 3
   </a>
 </p></li>
-<ol>
-  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#a-study-overview-and-methodology">Study Overview & Methodology</a></li>
+<ol><p>
+  <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#a-study-overview--methodology">Study Overview & Methodology</a></li>
   <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#b-results-summary">Results Summary</a></li>
   <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#c-identified-usability-issues">Identified Usability Issues</a></li>
   <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#d-next-steps--improvements">Next Steps / Improvements</a></li>
   <li><a href="https://github.com/SoenCapstone/GameOn/wiki/Usability-Testing-Release-3#e-key-difference-from-previous-testing">Key Difference from Previous Testing</a></li>
-</ol>
+</p></ol>
+</li>
 </ol>
 
 <li><p> Technical Design </p></li>
