@@ -50,14 +50,15 @@
     Usability Testing – Release 3
   </a>
 </p></li>
-<ol><p>
-  <li><a href="#r3-a">Study Overview & Methodology</a></li>
-  <li><a href="#r3-b">Results Summary</a></li>
-  <li><a href="#r3-c">Identified Usability Issues</a></li>
-  <li><a href="#r3-d">Next Steps / Improvements</a></li>
-  <li><a href="#r3-e">Key Difference from Previous Testing</a></li>
-</p></ol>
+<ol>
+  <li>Study Overview & Methodology</li>
+  <li>Results Summary</li>
+  <li>Identified Usability Issues</li>
+  <li>Next Steps / Improvements</li>
+  <li>Key Difference from Previous Testing</li>
 </ol>
+</ol>
+
 <li><p> Technical Design </p></li>
 <ol>
 
