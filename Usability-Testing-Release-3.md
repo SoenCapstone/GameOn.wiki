@@ -36,7 +36,7 @@ Testing Environment:
 #### Key Insights
 - Strong onboarding and team creation flow  
 - High engagement with core features  
-- **Main drop-off occurs at score submission (31%)**  
+- Main drop-off occurs at score submission (31%)
 - Users who completed tasks did so quickly (low friction)  
 - ~47% of users engaged with Playmaker organically  
 
