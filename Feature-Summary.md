@@ -15,14 +15,14 @@ Epic: [Issue #6](https://github.com/SoenCapstone/GameOn/issues/6)
 This feature is centered around user creation and authentication. After some re-designs, we delegated user creation and authentication to a third party to transfer some of the risk. Instead, we receive a token from Clerk and verify the token when a request is made to the back-end.
 
 # Feature 2: App Navigation
-Status: `IN PROGRESS`
+Status: `COMPLETE`
 
 Epic: [Issue #10](https://github.com/SoenCapstone/GameOn/issues/10)
 
 This feature encompasses the navigation layout and its components. It also includes some basic pages that are navigable like a user profile.
 
 # Feature 3: Team Spaces
-Status: `IN PROGRESS`
+Status: `COMPLETE`
 
 Epic: [Issue #53](https://github.com/SoenCapstone/GameOn/issues/53)
 
@@ -36,7 +36,7 @@ Epic: [Issue #38](https://github.com/SoenCapstone/GameOn/issues/38)
 This feature is centered around access levels for users within a team or league. It holds a set of permissions and roles and keeps track of roles assigned to users. This allows a variety of access levels depending. This has been delegated to the "Teams" and "Leagues" themselves.
 
 # Feature 5: League Spaces
-Status: `IN PROGRESS`
+Status: `COMPLETE`
 
 Epic: [Issue #60](https://github.com/SoenCapstone/GameOn/issues/60)
 
