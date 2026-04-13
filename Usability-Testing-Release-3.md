@@ -29,7 +29,7 @@ Testing Environment:
 - 69% submitted a score (9/13 users)  
 
 #### Additional Observations
-- A majority of participants selected **soccer** when creating a team  
+- majority of participants selected **soccer** when creating a team  
 - This suggests the sport selection flow is intuitive and easy to use  
 - However, this introduces a **testing bias**, as other sports were less represented  
 
