@@ -114,10 +114,12 @@ Final production-ready deployment of GameOn, incorporating all feedback and opti
 
 ## Rollout & Growth Strategy
 
-To encourage adoption and real-world usage:
+To encourage adoption and real-world usage, we might implement strategies such as:
 
-- Partner with **advertisement agencies or sports organizations** interested in amateur and semi-professional leagues  
-- Collaborate with **sports influencers and local coaches** to host online events, webinars, or demos, showcasing the platform’s features in action 
+- Partnering up with advertisement or sports company that might be interested
+- Giving out free “Pro tokens” to student sports organizations as an incentive to use the app
+- Trials to the pro features for renowned teams or leagues that might show interest
+
 
 These strategies help drive early adoption while gathering meaningful feedback from real users.
 
