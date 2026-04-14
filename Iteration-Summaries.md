@@ -88,4 +88,5 @@ During this iteration, the team focused on completing core competitive features 
 
 ## m. iteration 13
 
+During this release, the team focused on completing key product features and stabilizing the platform for delivery. Major work included implementing the Home Feed, Playmaker saved plays system, League role management, and match-related enhancements such as league match members and referee features. Significant backend improvements were also made, including match result processing, standardized error handling, and resolving critical security vulnerabilities. Additionally, deployment pipelines, usability testing, and integration testing were strengthened to ensure production readiness.
 
