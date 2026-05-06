@@ -6,7 +6,7 @@ This is a digram of the architecture
 
 ### System Block Diagram
 
-![Front-end and Back-end components](https://github.com/SoenCapstone/GameOn/blob/main/Documentation/Design/Architecture/overall_block_diagram.png)
+<img width="671" height="551" alt="image" src="https://github.com/user-attachments/assets/3f48c37f-b1fa-48a8-8d94-9afd4ed757e6" />
 
 This diagram shows the various components for the front-end and back-end.
 
@@ -49,7 +49,7 @@ This diagram shows how the team service manages entities like **Team**, **Member
 
 ### General User Interaction Sequence
 
-![Generic interaction flow](https://github.com/SoenCapstone/GameOn/blob/main/Documentation/Design/Architecture/overall_interaction.png)
+<img width="681" height="102" alt="image" src="https://github.com/user-attachments/assets/b498e534-b569-45cc-9a35-bb58f97ca7cd" />
 
 This diagram shows the general sequence for a user's interaction with our app and how the request pipeline goes from the front-end to the back-end.
 
